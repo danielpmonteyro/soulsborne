@@ -1,0 +1,3361 @@
+[
+  {
+    "name": "Iudex Gundyr",
+    "location": "Cemetery of Ash",
+    "type": "solo_boss",
+    "is_optional": false,
+    "is_DLC": false,
+    "lore": {
+      "title": "Judge of Ash",
+      "description": "Iudex Gundyr was once a chosen champion, an Unkindled tasked with linking the First Flame, but he arrived at his destination too late, finding 'a shrine without fire, and a bell that would not toll'. Defeated by an 'unknown warrior,' his fate was sealed, and he became the 'sheath to a coiled sword.' His failed quest was transformed into an eternal duty: to stand as the Iudex (Latin for 'Judge'), testing all future Ashen Ones who begin the same journey. The fight is initiated when the player draws the Coiled Sword from his petrified body.",
+      "connections": [
+        "The most prominent theory is that the player character is the very 'unknown warrior' who defeats Gundyr in his prime (as Champion Gundyr in the Untended Graves), thus creating a time loop that seals Gundyr's fate as the Iudex.",
+        "He is an Abyssal Host, corrupted by the Pus of Man parasite that erupts from his body. This makes him susceptible to bonus damage from weapons forged to combat the Abyss, such as the Farron Greatsword.",
+        "Lore theories and cut content suggest a possible connection to the royal family of Lothric and the twisted experiments of Oceiros, the Consumed King."
+      ]
+    },
+    "enemies": {
+      "Iudex Gundyr": {
+        "hp": {
+          "ng": 1037,
+          "ng_plus": 3561
+        },
+        "description": "An armored knight wielding a massive halberd, found inert in the center of a ruined courtyard. The fight begins when the player pulls the Coiled Sword from his chest. At approximately 55% health, Gundyr transforms as a monstrous, serpentine Abyssal parasite—the Pus of Man—erupts violently from his back, dramatically altering his moveset and abilities."
+      }
+    },
+    "phase_logic": [
+      {
+        "trigger": "Phase 1 (100% - 55% HP)",
+        "effect": "In his initial form, Gundyr fights as a disciplined knight. His movements are powerful and deliberate, utilizing his halberd with wide, sweeping attacks and lunging thrusts that are highly telegraphed and parryable, serving as a tutorial for the parry mechanic."
+      },
+      {
+        "trigger": "Phase 2 (Below 55% HP)",
+        "effect": "The Pus of Man parasite erupts, and the fight's nature changes completely. Gundyr's attacks become more chaotic, with dramatically increased range and erratic patterns. He is no longer parryable in this phase, forcing the player to adapt to a purely evasive combat style."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Horizontal Swing Combo (Phase 1)",
+        "type": "Melee",
+        "description": "A series of wide, sweeping attacks with the halberd, often concluding with a ground stab and upward launch.",
+        "damage_type": [
+          "Physical"
+        ],
+        "recommended_response": "Highly telegraphed and parryable. Dodging through the swings toward Gundyr is also effective.",
+        "notes": "Primary attack string in his first phase."
+      },
+      {
+        "name": "Plunge (Phase 1)",
+        "type": "Melee",
+        "description": "Leaps high into the air before crashing down with a halberd slam.",
+        "damage_type": [
+          "Physical"
+        ],
+        "recommended_response": "The hang-time is deceptively long; delay the dodge until he begins to fall. Creates a large punish window on landing.",
+        "notes": ""
+      },
+      {
+        "name": "Swipe (Phase 2)",
+        "type": "Melee",
+        "description": "The mutated hand of the Pus of Man performs a wide swipe, often followed by a delayed, heavy slam.",
+        "damage_type": [
+          "Physical",
+          "Dark"
+        ],
+        "recommended_response": "Dodge through the swipe and be prepared for the follow-up slam.",
+        "notes": "The primary new threat in the second phase, with extensive range."
+      },
+      {
+        "name": "Leaping Combo (Phase 2)",
+        "type": "Melee Combo",
+        "description": "A multi-hit combo initiated by slamming the mutated hand down, followed by coordinated swings from both the halberd and the creature.",
+        "damage_type": [
+          "Physical",
+          "Dark"
+        ],
+        "recommended_response": "Highly damaging and chaotic. The safest position is to roll behind Gundyr's main body as the combo begins.",
+        "notes": ""
+      }
+    ],
+    "resistances": {
+      "physical": "Moderately resistant, weakest to Strike damage.",
+      "elemental": "Weakest to Lightning (takes 14% increased damage). Highly resistant to Dark (38% absorption).",
+      "fire": "The Pus of Man parasite has a specific, unlisted hyper-vulnerability to fire that includes a severe stagger reaction.",
+      "auxiliary": "Susceptible to Bleed and Frost. Immune to Poison."
+    },
+    "rewards": {
+      "souls": {
+        "NG": 3000,
+        "NG+": 15000,
+        "NG+2": 16500
+      },
+      "items": [
+        {
+          "condition": "Guaranteed drop upon defeat.",
+          "items": [
+            "Coiled Sword"
+          ]
+        }
+      ]
+    },
+    "strategy": {
+      "general": [
+        "Stamina management is critical. Never fully deplete your stamina bar, always preserving enough for an emergency roll.",
+        "Learn to dodge through or into attacks to reposition behind the enemy, rather than simply rolling backward."
+      ],
+      "melee_build": [
+        "In Phase 1, parrying his telegraphed halberd attacks is the most effective strategy. Alternatively, stay close and circle to his right (the player's left) as many of his swings will miss.",
+        "In Phase 2, immediately reposition to Gundyr's side or rear to escape the Pus of Man's devastating frontal assaults. Use Firebombs to exploit the parasite's weakness to fire and trigger a long stagger animation."
+      ],
+      "ranged_build": [
+        "Maintain a 'medium' range to avoid triggering his powerful gap-closing attacks.",
+        "Backpedal continuously and cast quick spells immediately after he finishes an attack combo.",
+        "Pyromancers have a distinct advantage in Phase 2, as their spells exploit the parasite's acute vulnerability to fire."
+      ],
+      "coop": [
+        "The Iudex Gundyr encounter is a strictly solo experience.",
+        "The game's multiplayer systems are not active in the Cemetery of Ash tutorial area, so no cooperative summons are possible."
+      ]
+    },
+    "theories": [
+      "The most prevalent theory posits a time loop where the player character, by defeating Champion Gundyr in the past, is the 'unknown warrior' who sealed Gundyr's fate, creating the very judge they face at the start of their journey.",
+      "The Pus of Man corruption may have originated from the heretical experiments of King Oceiros in the Grand Archives, with some theories suggesting Gundyr himself has a connection to the royal bloodline of Lothric.",
+      "Item descriptions hint that Gundyr may have been a king who was imprisoned, which caused him to be 'belated' in his quest to link the fire, making his failure the result of a conspiracy."
+    ],
+    "notes": [
+      "Iudex Gundyr is the mandatory tutorial boss of Dark Souls 3. Player achievement data suggests that historically, nearly one in five players who start the game are unable to defeat him.",
+      "He does not drop a transposable Boss Soul. That reward is dropped by his prime incarnation, Champion Gundyr.",
+      "The Coiled Sword obtained upon his defeat is a key item used to restore the central bonfire in Firelink Shrine, enabling warping."
+    ]
+  },
+  {
+    "name": "Vordt of the Boreal Valley",
+    "location": "High Wall of Lothric",
+    "type": "solo_boss",
+    "is_optional": false,
+    "is_DLC": false,
+    "lore": {
+      "title": "The Pontiff's Watchdog",
+      "description": "Vordt was once an Outrider Knight of Irithyll, exiled by Pontiff Sulyvahn. Sulyvahn bestowed upon him a 'bewitched ring'—one of the 'eyes of the Pontiff'—which was a tool of corruption that gradually drove him mad and transformed him into a frenzied beast. Vordt is a tragic figure, a fallen knight repurposed as a 'vile watchdog' whose sole purpose is to guard the exit from the High Wall of Lothric, preventing the Ashen One from beginning their quest.",
+      "connections": [
+        "He was one of the Outrider Knights who served Pontiff Sulyvahn of Irithyll.",
+        "He has a deep and tragic connection to the Dancer of the Boreal Valley, another Outrider Knight whom he was 'never far from,' implying a close bond that persisted even after their transformation into beasts.",
+        "The player's encounter with Vordt is their first direct confrontation with the will and corrupting influence of Pontiff Sulyvahn, long before they reach Irithyll."
+      ]
+    },
+    "enemies": {
+      "Vordt of the Boreal Valley": {
+        "hp": {
+          "ng": "Data Not Available",
+          "ng_plus": "Data Not Available"
+        },
+        "description": "A hulking, bestial sentinel in heavy armor, moving on all fours like a hound. He wields a massive great hammer and attacks with wide, telegraphed swings and devastating charge attacks that inflict Frostbite."
+      }
+    },
+    "phase_logic": [
+      {
+        "trigger": "Phase 1 (100% - ~60% HP)",
+        "effect": "Vordt moves like a ponderous, armored beast with relatively slow attacks. He has a critical blind spot underneath his torso and behind his hind legs, which players are encouraged to exploit."
+      },
+      {
+        "trigger": "Phase 2 (Below ~60% HP)",
+        "effect": "Vordt roars and envelops himself in a Frost aura. He becomes significantly faster and more aggressive, gaining a terrifying three-charge combo attack and a wide, sweeping Frost Breath."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Mace Swing",
+        "type": "Melee",
+        "description": "A wide, telegraphed horizontal swing with his great hammer.",
+        "damage_type": [
+          "Physical"
+        ],
+        "recommended_response": "Easily avoided by rolling towards and under his body. This attack creates a large opening for counter-attacks.",
+        "notes": ""
+      },
+      {
+        "name": "Charge Combo",
+        "type": "Melee",
+        "description": "Vordt lowers his head and charges across the arena three consecutive times. The final charge inflicts heavy damage and can stagger.",
+        "damage_type": [
+          "Physical"
+        ],
+        "recommended_response": "The most effective way to evade this is to roll towards or into the charge, using invincibility frames to pass through him.",
+        "notes": "Used only in Phase 2. Blocking is highly inadvisable."
+      },
+      {
+        "name": "Frost Breath",
+        "type": "Ranged AoE",
+        "description": "Typically after the third charge, Vordt's mouth glows as he prepares to unleash a wide, sweeping cone of Frost.",
+        "damage_type": [
+          "Magic (Frost)"
+        ],
+        "recommended_response": "The wind-up for this attack is extremely long, creating the largest damage window in the entire fight. Sprint to his side or rear and attack relentlessly.",
+        "notes": "Used only in Phase 2. A powerful attack to his head during the charge-up can interrupt it and stagger him."
+      }
+    ],
+    "resistances": {
+      "physical": "Standard resistance to all physical types.",
+      "elemental": "Very weak to Dark. Weak to Fire and Lightning.",
+      "auxiliary": "Immune to Bleed and Poison. Resistant to the Frostbite status effect that he himself inflicts."
+    },
+    "rewards": {
+      "souls": {
+        "NG": "Data Not Available",
+        "NG+": "Data Not Available"
+      },
+      "items": [
+        {
+          "condition": "Guaranteed drop upon defeat.",
+          "items": [
+            "Soul of Boreal Valley Vordt"
+          ]
+        },
+        {
+          "condition": "The Soul of Boreal Valley Vordt can be given to Ludleth of Courland for Soul Transposition.",
+          "items": [
+            "Vordt's Great Hammer",
+            "Pontiff's Left Eye"
+          ]
+        }
+      ]
+    },
+    "strategy": {
+      "general": [
+        "The most critical principle is aggressive positioning: stay as close to Vordt as possible, aiming for the safe zones underneath his torso and behind his hind legs.",
+        "Evasion should be proactive; rolling into his attacks, rather than away from them, uses invincibility frames to pass through the hitbox while simultaneously maintaining an advantageous position.",
+        "The fight serves as a tutorial for multi-phase bosses, teaching players to recognize transition cues and adapt to a changing moveset."
+      ],
+      "melee_build": [
+        "The main strategy is to 'hug his butt' and remain there. When he leaps away, sprint after him immediately to close the gap.",
+        "In Phase 2, evade the three charges by rolling into them, then sprint to his flank or rear to exploit the long opening created by his Frost Breath attack.",
+        "The Deep Battle Axe, found in the High Wall of Lothric, is a premier weapon for this fight due to Vordt's extreme weakness to Dark damage."
+      ],
+      "ranged_build": [
+        "A pure 'kiting' strategy is ineffective due to his relentless forward pressure. It is more effective to adopt the melee approach: stay underneath him and cast powerful, close-range spells.",
+        "The safest and most effective times to cast are during his long phase transition animation and his Frost Breath attack."
+      ],
+      "coop": [
+        "Summoning allies divides Vordt's aggression, making it much easier to position in his blind spots.",
+        "Two NPC phantoms can be summoned: Sword Master (his sign appears near the fog gate if he has been defeated at Firelink Shrine) and Lion Knight Albert (his sign is before the final stairs, but only if the Dancer has not been defeated)."
+      ]
+    },
+    "theories": [
+      "One theory suggests Vordt is a spiritual successor to Executioner Smough from Dark Souls, based on his immense size, use of a great hammer, and role as a guardian.",
+      "A more substantiated theory posits that the bestial transformation of the Outrider Knights is a result of Pontiff Sulyvahn's research into the Abyss, drawing strong parallels to the fate of Manus, Father of the Abyss."
+    ],
+    "notes": [
+      "It is possible to perform a visceral attack on Vordt by hitting his head with a powerful charged heavy attack during his Frost Breath animation, which will break his poise.",
+      "Cut content from the game files indicates his helmet was originally an obtainable armor piece, and some pre-release builds depicted him with babies attached to his chest.",
+      "The name 'Vordt' is widely believed to be a derivation of the Dutch word 'vorst,' which translates to 'frost.'"
+    ]
+  },
+  {
+    "name": "Dancer of the Boreal Valley",
+    "location": "High Wall of Lothric",
+    "type": "solo_boss",
+    "is_optional": false,
+    "is_DLC": false,
+    "lore": {
+      "title": "The Veiled Sentinel of Lothric",
+      "description": "The Dancer is a 'distant daughter of the formal royal family,' strongly implied to be a direct descendant of Gwynevere, Princess of Sunlight. Her noble birth made her a threat to Pontiff Sulyvahn, who subjugated her, forcing her to first serve as a dancer and then as an Outrider Knight, a role equivalent to exile. The 'black eyes of the Pontiff'—likely one of his insidious rings—eventually transformed her into the beastly creature the player fights, her armor fusing with her own hide. She was then placed as a final sentinel at the entrance to Lothric Castle.",
+      "connections": [
+        "She is a descendant of the old royal family of Anor Londo, the divine lineage of Gwyn, Lord of Sunlight.",
+        "She was subjugated and transformed by Pontiff Sulyvahn of Irithyll.",
+        "As a fellow Outrider Knight, she was a partner to Vordt of the Boreal Valley, and lore suggests they were 'never far apart from each other,' sharing a tragic fate.",
+        "Her paired enchanted swords are symbolic of her forced vows and allegiance to Sulyvahn."
+      ]
+    },
+    "enemies": {
+      "Dancer of the Boreal Valley": {
+        "hp": {
+          "ng": 5111,
+          "ng_plus": 6625
+        },
+        "description": "A towering, unnaturally slender figure whose movements are slow, fluid, and ethereal, like a dance. This graceful motion is in stark contrast to the speed and precision of her attacks, creating a unique and unsettling rhythm. She wields a single flaming sword in her first phase and adds a second, dark-enchanted sword in her second phase."
+      }
+    },
+    "phase_logic": [
+      {
+        "trigger": "Phase 1 (100% to ~50% HP)",
+        "effect": "The Dancer wields her flaming sword in her left hand. Her movements are deliberate and sweeping, with attacks that have a deceptive, delayed timing, following a 3/4 waltz tempo that can punish players who dodge too early."
+      },
+      {
+        "trigger": "Phase 2 (Below ~50% HP)",
+        "effect": "She kneels and pulls a second, dark-enchanted sword from the ground. She immediately unleashes her most infamous attack: a long, continuous spinning combo. Her aggression and the complexity of her attacks increase dramatically in this phase."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Grab",
+        "type": "Melee",
+        "description": "A slow, sweeping grab performed with her free right hand. If it connects, she lifts the player and impales them on her sword.",
+        "damage_type": [
+          "Physical"
+        ],
+        "recommended_response": "The windup is slow and telegraphed. Roll backwards or into the grab to evade. It is highly punishable if dodged successfully.",
+        "notes": "Used only in Phase 1. Deals extremely high damage and is often a one-shot kill."
+      },
+      {
+        "name": "Dancer's Grace (Spin Attack)",
+        "type": "Melee Combo",
+        "description": "The signature attack of Phase 2. The Dancer extends both arms and begins a long, continuous spinning combo of seven to eight full rotations while advancing on the player.",
+        "damage_type": [
+          "Physical",
+          "Fire",
+          "Dark"
+        ],
+        "recommended_response": "Do not attempt to block or roll through it. Sprint away to create distance or use the pillars in the room for cover.",
+        "notes": "This is the most dangerous move in her arsenal. It is punishable with a few hits after the final spin."
+      },
+      {
+        "name": "Kiss of Flame",
+        "type": "Melee AoE",
+        "description": "Raises her left hand to her face, then slams it into the ground, creating a large point-blank fiery explosion.",
+        "damage_type": [
+          "Fire"
+        ],
+        "recommended_response": "Back away to avoid the AoE. The Dancer is completely immobile during this animation, creating a very large window to attack her from behind.",
+        "notes": "Used only in Phase 1."
+      }
+    ],
+    "resistances": {
+      "physical": "Moderate resistance to all physical types.",
+      "elemental": "Major weakness to Dark (takes 26% increased damage). Also weak to Lightning. Resistant to Fire.",
+      "auxiliary": "Susceptible to Bleed. Immune to Poison, Toxic, and Frost."
+    },
+    "rewards": {
+      "souls": {
+        "NG": 60000,
+        "NG+": 180000,
+        "NG+2": 200000
+      },
+      "items": [
+        {
+          "condition": "Guaranteed drop upon defeat.",
+          "items": [
+            "Soul of the Dancer"
+          ]
+        },
+        {
+          "condition": "The Soul of the Dancer can be given to Ludleth of Courland for Soul Transposition.",
+          "items": [
+            "Dancer's Enchanted Swords",
+            "Soothing Sunlight"
+          ]
+        }
+      ]
+    },
+    "strategy": {
+      "general": [
+        "The fight can be triggered at any time by killing High Priestess Emma, allowing for a very difficult early-game challenge.",
+        "The most important principle is to avoid greed; limit attacks to one or two safe hits during her recovery animations.",
+        "The safest position is directly behind her, near her right leg. This causes many of her wide swings to miss entirely.",
+        "Use the four large pillars in the arena for cover, especially against her spinning attack in Phase 2."
+      ],
+      "melee_build": [
+        "Weapons that inflict Bleed (like the Warden Twinblades buffed with Carthus Rouge) are exceptionally effective.",
+        "Exploiting her profound weakness to Dark damage is a premier strategy. The Dark Hand, available early from Yuria of Londor, is one of the best weapons for this fight."
+      ],
+      "ranged_build": [
+        "The miracles Gnaw and Dorhys' Gnawing are extremely powerful, as they deal Dark damage and inflict massive Bleed buildup from a safe range.",
+        "Pyromancers can use spells like Black Fire Orb to target her Dark vulnerability.",
+        "Sorcerers should use the long animations of her attacks to retreat to a safe distance and cast powerful spells."
+      ],
+      "coop": [
+        "The Dancer's AI has a strong 'tunnel vision' effect. In co-op, one player can draw her aggression while others attack her from behind.",
+        "For an early-game attempt, the NPC Sword Master can be summoned if Vordt has not yet been defeated."
+      ]
+    },
+    "theories": [
+      "The most heavily supported theory is that the Dancer is a descendant of Gwynevere, Princess of Sunlight, based on evidence from her soul, crown, and the miracle she yields.",
+      "A popular but largely debunked theory suggested she was Lord's Blade Ciaran from the original Dark Souls, based on aesthetic similarities.",
+      "A speculative theory suggests the Dancer is blind, which would explain her obscured face and her cautious, rhythmic 'echolocation' footsteps."
+    ],
+    "notes": [
+      "The sound of the Dancer's footsteps is perfectly in tempo with the 3/4 time signature of the boss theme music, audibly reinforcing the 'dance' motif.",
+      "She can be staggered by sufficient damage to her head (typically with overhead attacks), leaving her open to a visceral attack.",
+      "Upon her defeat, the game displays the message 'HEIR OF FIRE DESTROYED,' a significant designation that places her in the same category as the Lords of Cinder."
+    ]
+  },
+  {
+    "name": "Curse-Rotted Greatwood",
+    "location": "Undead Settlement",
+    "type": "duo_boss",
+    "is_optional": true,
+    "is_DLC": false,
+    "lore": {
+      "title": "The Tragic Spirit Tree",
+      "description": "The Curse-Rotted Greatwood was once a benevolent 'spirit tree.' The inhabitants of the Undead Settlement, overwhelmed by the Undead Curse, turned to the tree as a sacrificial vessel, sealing the worst of their afflictions and cursed individuals within it. Overwhelmed by the sheer volume of suffering it absorbed, the noble tree became corrupted and monstrous, a living prison for the very despair it sought to contain. The Hollows in the arena worship and defend it, suggesting the tree willingly took on their curses to protect them.",
+      "connections": [
+        "It served as a vessel for the curses of the Undead Settlement.",
+        "The weapons transposed from its soul connect it to Earl Arstor of Carim from the age of Dark Souls 1 and Lucatiel of Mirrah from Dark Souls 2, implying it absorbed the souls of many powerful cursed individuals from different eras.",
+        "The Pit of Hollows, where the second phase of the fight takes place, is the location of the Mound-Makers covenant altar, suggesting the concentrated despair within the tree is the source of the covenant's madness."
+      ]
+    },
+    "enemies": {
+      "Curse-Rotted Greatwood": {
+        "hp": {
+          "ng": 5405,
+          "ng_plus": 15444
+        },
+        "description": "A massive, sentient, and corrupted spirit tree whose main body is invulnerable. The fight is an environmental puzzle rather than a traditional combat encounter. Victory is achieved only by targeting and destroying the fragile, pus-filled egg sacs that adorn its limbs and torso."
+      }
+    },
+    "phase_logic": [
+      {
+        "trigger": "Phase One (Courtyard)",
+        "effect": "The fight begins in a courtyard with endlessly respawning Peasant Hollows supporting the boss. The player's objective is to destroy the large cluster of egg sacs on the Greatwood's groin."
+      },
+      {
+        "trigger": "Phase Two (Pit of Hollows)",
+        "effect": "Triggered when the main groin sac is destroyed. The floor shatters, plunging the player and boss into a cavern below. A large, pale, humanoid arm bursts from the Greatwood's torso, granting it a new and far more dangerous set of attacks."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Rear Roll",
+        "type": "Melee",
+        "description": "Leaning forward slightly, the boss rolls backward onto its back, attempting to crush any players attacking from behind.",
+        "damage_type": [
+          "Physical"
+        ],
+        "recommended_response": "This is a key defensive maneuver that requires an immediate retreat.",
+        "notes": "Used in Phase 1."
+      },
+      {
+        "name": "Emergent Hand - Grab",
+        "type": "Grab",
+        "description": "The pale hand that emerges in Phase 2 lunges forward in an attempt to grab the player. If successful, the player is lifted and slammed for devastating damage.",
+        "damage_type": [
+          "Physical"
+        ],
+        "recommended_response": "Dodge to the side or maintain distance. Do not linger in front of the boss.",
+        "notes": "This is its most lethal attack."
+      },
+      {
+        "name": "Body Slam",
+        "type": "Melee",
+        "description": "The Greatwood stands fully erect on its legs before falling forward, crashing its entire torso onto the ground.",
+        "damage_type": [
+          "Physical"
+        ],
+        "recommended_response": "This attack has a very long and obvious telegraph. Dodge to the side and use the long recovery period to attack its weak points.",
+        "notes": "Used in Phase 2, this provides the safest and most reliable window for attacking."
+      }
+    ],
+    "resistances": {
+      "body": "Functionally immune to all damage.",
+      "weak_points": "Extremely weak to Fire (-110% absorption). Also vulnerable to Slash and Thrust damage.",
+      "auxiliary": "Immune to Poison, Toxic, Bleed, and Frostbite."
+    },
+    "rewards": {
+      "souls": {
+        "NG": 7000,
+        "NG+": 35000,
+        "NG+2": 38500
+      },
+      "items": [
+        {
+          "condition": "Guaranteed drop upon defeat.",
+          "items": [
+            "Transposing Kiln",
+            "Soul of the Rotted Greatwood"
+          ]
+        },
+        {
+          "condition": "The Soul of the Rotted Greatwood can be given to Ludleth of Courland for Soul Transposition.",
+          "items": [
+            "Hollowslayer Greatsword",
+            "Arstor's Spear"
+          ]
+        }
+      ]
+    },
+    "strategy": {
+      "general": [
+        "The fight is a puzzle; prioritize destroying the egg sacs on its body while avoiding its slow attacks.",
+        "Before the fight, clear as many of the respawning Peasant Hollows from the courtyard as possible.",
+        "An effective sequence for destroying the sacs is: groin (to trigger phase 2), left hand, left ankle, right thigh, and finally the lower back."
+      ],
+      "melee_build": [
+        "Use weapons with vertical, overhead swings (like greatswords) to more easily reach the sacs on its limbs and back.",
+        "In Phase 2, bait its highly telegraphed Body Slam attack, then run in and attack the exposed sacs during its long recovery."
+      ],
+      "ranged_build": [
+        "Manual aiming is required, as the lock-on targets the invulnerable main body.",
+        "Pyromancers have a massive advantage due to the boss's extreme fire weakness. Spells like Fire Orb will destroy the sacs in seconds.",
+        "The sorcery Pestilent Mist is also highly effective, as it deals damage directly to the boss's health, potentially allowing you to skip the more dangerous second phase entirely."
+      ],
+      "coop": [
+        "Use a 'tank' player with high defense to draw the boss's attention to the front.",
+        "This allows the other players to freely and safely circle to its flanks and rear to attack the various egg sacs."
+      ]
+    },
+    "theories": [
+      "The pale arm that emerges in Phase 2 could belong to a powerful cursed individual sealed within, a gestating Giant, or be a physical manifestation of the coalesced curses themselves.",
+      "The immense concentration of madness and despair within the pit below the Greatwood is theorized to be the source of the Mound-Makers covenant's deranged power.",
+      "The tree may have willingly acted as a massive, living Purging Stone for the settlement, but became overwhelmed by the sheer volume of curses it absorbed."
+    ],
+    "notes": [
+      "Defeating this optional boss is required to unlock Soul Transposition, a core crafting mechanic.",
+      "The boss is susceptible to Alluring Skulls, which implies that the consciousness animating it is derived from the countless Hollowed souls trapped within.",
+      "Defeating the Greatwood is a progression flag for certain NPC quests, notably triggering the death of Yoel of Londor, which is necessary to advance the 'Usurpation of Fire' ending path."
+    ]
+  },
+  {
+    "name": "Crystal Sage",
+    "location": "Road of Sacrifices",
+    "type": "solo_boss",
+    "is_optional": false,
+    "is_DLC": false,
+    "lore": {
+      "title": "The Sage of the Crucifixion Woods",
+      "description": "The Crystal Sage is one of a legendary pair of twin sorcerers who were revered as spiritual guides for the scholars of the Grand Archives. They are named as the 'successors to the great sage Logan,' linking them to the legacy of brilliant but self-destructive research into crystal sorcery. At some point, an ideological schism led this twin to form a pact with Farron's Undead Legion, adapting the arcane arts for the battlefield and weaponizing forbidden knowledge for worldly power.",
+      "connections": [
+        "He is one of a pair of twin Sages; the other twin is encountered as a recurring enemy in the Grand Archives.",
+        "The Sages are successors to 'Big Hat' Logan from the age of Dark Souls 1, and their oversized hats are a symbol of this lineage.",
+        "This Sage allied with Farron's Undead Legion (the Abyss Watchers), providing them with magical support and items like the Sage's Coal and Sage Ring."
+      ]
+    },
+    "enemies": {
+      "Crystal Sage": {
+        "hp": {
+          "ng": 2724,
+          "ng_plus": 2727
+        },
+        "description": "A sorcerer wearing a large, iconic hat, who attacks with a variety of potent crystal sorceries. The fight is a 'glass cannon' encounter, as the Sage has a relatively modest health pool but can quickly overwhelm an unprepared player with high damage output. The battle takes place in a large, ruined courtyard with crumbling pillars that offer crucial cover."
+      }
+    },
+    "phase_logic": [
+      {
+        "trigger": "Phase One (100% - 60% HP)",
+        "effect": "The fight begins as a duel against the single Sage. He remains stationary while casting a variety of purple crystal sorceries, teleporting to a new location after taking sufficient damage."
+      },
+      {
+        "trigger": "Phase Two (Below 60% HP)",
+        "effect": "The Sage begins summoning several fragile clones of himself with each teleport. The key to this phase is identifying the real Sage, who casts purple magic, while the clones, who are destroyed in a single hit, cast less powerful blue magic."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Crystal Homing Soulmass",
+        "type": "Delayed Projectile Barrage",
+        "description": "The Sage summons five purple crystal orbs that float above his head and fire at the player when they get too close.",
+        "damage_type": [
+          "Magic"
+        ],
+        "recommended_response": "Rush the Sage to trigger the orbs, then dodge through them to attack him.",
+        "notes": "While at least one orb from this spell is active, the Sage cannot teleport. This can be exploited to lock him in place and skip Phase Two entirely."
+      },
+      {
+        "name": "White Dragon Breath",
+        "type": "Linear AoE",
+        "description": "The Sage fires a beam of energy along the ground that erupts into a path of damaging crystals.",
+        "damage_type": [
+          "Magic"
+        ],
+        "recommended_response": "Heavily telegraphed and easily avoided by dodging to the side.",
+        "notes": "Both the initial beam and the subsequent crystal eruption inflict damage."
+      },
+      {
+        "name": "Crystal Soul Spear (Clones)",
+        "type": "High-Speed Projectile",
+        "description": "The clones in Phase Two fire a fast-moving, high-damage blue soul spear.",
+        "damage_type": [
+          "Magic"
+        ],
+        "recommended_response": "Use pillars for cover or dodge roll.",
+        "notes": "This is the clones' most dangerous attack and can easily stagger a player, leaving them vulnerable to follow-up attacks."
+      }
+    ],
+    "resistances": {
+      "physical": "Highly vulnerable to Strike and Thrust damage (0% absorption).",
+      "elemental": "Extremely high resistance to Magic (50% absorption). Vulnerable to Dark.",
+      "auxiliary": "Moderate resistance to all standard status effects (Poison, Toxic, Bleed, Frost)."
+    },
+    "rewards": {
+      "souls": {
+        "NG": 8000,
+        "NG+": 24000,
+        "NG+2": 26400
+      },
+      "items": [
+        {
+          "condition": "Guaranteed drop upon defeat.",
+          "items": [
+            "Soul of a Crystal Sage"
+          ]
+        },
+        {
+          "condition": "The Soul of a Crystal Sage can be given to Ludleth of Courland for Soul Transposition.",
+          "items": [
+            "Crystal Sage's Rapier",
+            "Crystal Hail"
+          ]
+        },
+        {
+          "condition": "Becomes available for purchase from the Shrine Handmaid after the boss is defeated.",
+          "items": [
+            "Sage's Big Hat"
+          ]
+        }
+      ]
+    },
+    "strategy": {
+      "general": [
+        "An aggressive 'bum-rush' strategy is exceptionally effective due to the Sage's low poise and health.",
+        "Use the pillars in the arena for temporary cover to heal, but remain mobile to avoid the Crystal Hail attack.",
+        "In Phase Two, the clones are destroyed in a single hit. The real Sage casts purple magic, while the clones cast blue magic."
+      ],
+      "melee_build": [
+        "Immediately sprint towards the Sage and attack relentlessly to stagger it and deal massive damage before it can teleport.",
+        "In Phase Two, use Throwing Knives to instantly and safely destroy the clones from a distance, creating a clear path to the real Sage."
+      ],
+      "ranged_build": [
+        "Sorcerers face a difficult challenge due to the Sage's 50% magic resistance; using a Raw-infused melee weapon is often more effective.",
+        "Pyromancers are very effective. The pyromancy Sacred Flame can trivialize the encounter by grabbing and stun-locking the Sage repeatedly."
+      ],
+      "coop": [
+        "The NPC phantom Eygon of Carim can be summoned for this fight.",
+        "His summon sign is hidden behind a pillar in the room just before the boss fog wall.",
+        "Eygon is a durable companion who can effectively draw the Sage's aggression, which is invaluable for managing the clones in Phase Two."
+      ]
+    },
+    "theories": [
+      "The most prevalent theory is that the Sages are direct disciples or hollowed derivatives of Big Hat Logan from Dark Souls 1, supported by their shared mastery of crystal sorcery and iconic hats.",
+      "An early theory that the Sages were bird-like Corvians has been debunked; they wear a plague doctor-style mask under their hats."
+    ],
+    "notes": [
+      "Defeat of this mandatory boss is required to gain access to the Cathedral of the Deep.",
+      "The fight is designed to reward physical aggression, as the Sage has extremely high magic resistance but is very vulnerable to physical damage, especially Strike and Thrust.",
+      "The second Crystal Sage twin is encountered as a recurring, teleporting enemy in the Grand Archives. It can be easily killed using 'cheese' strategies like Poison Mist or Dung Pies."
+    ]
+  },
+  {
+    "name": "Deacons of the Deep",
+    "location": "Cathedral of the Deep",
+    "type": "duo_boss",
+    "is_optional": false,
+    "is_DLC": false,
+    "lore": {
+      "title": "The Cathedral Guardians",
+      "description": "The Deacons were once clergy of the Way of White, tasked with guarding and sealing away the mysterious entity known as 'the Deep' within their Cathedral. However, they were corrupted by the influence of Aldrich, a cleric who embraced the Deep and eventually became a Lord of Cinder. The Deacons became his worshippers, and their purpose was twisted from that of jailers to guardians of their absent master's empty coffin. The encounter is a mechanical metaphor for their fall from grace and the hollowing of their faith.",
+      "connections": [
+        "They are the corrupted servants of Aldrich, Devourer of Gods, one of the Lords of Cinder.",
+        "Their leadership included three Archdeacons: Royce, who becomes the main boss target in Phase 2; McDonnell, who founded the Aldrich Faithful covenant; and Klimt.",
+        "The 'Deep' is an ambiguous power, distinct from the Abyss, and is associated with water, darkness, and sediment. Some theories link it to a new form of Death, once the domain of Gravelord Nito."
+      ]
+    },
+    "enemies": {
+      "Deacons of the Deep": {
+        "hp": {
+          "ng": 4099,
+          "ng_plus": 8796
+        },
+        "description": "A 'Mob Boss' encounter that pits the player against a large, perpetually respawning congregation of clerics. The fight is a 'paradigm check' that shifts the focus from dueling a single target to crowd control and target prioritization. The boss has a single, shared health bar that can only be damaged by attacking specific, high-priority deacons within the mob."
+      }
+    },
+    "phase_logic": [
+      {
+        "trigger": "Phase One (100% to ~65% HP)",
+        "effect": "The 'seeking' phase. The player must hunt down and kill a single deacon possessed by a luminous red aura. This is the only enemy that can be damaged to lower the boss's main health bar. Upon its death, the aura transfers to another random deacon in the congregation."
+      },
+      {
+        "trigger": "Phase Two (Below ~65% HP)",
+        "effect": "The 'breaching' phase. Archdeacon Royce becomes the permanent primary target, possessed by the red aura. He is protected by a phalanx of heavy 'Fat Deacons' and supported by two blue-robed healers. This phase introduces a 'soft enrage' mechanic: a room-wide curse that will instantly kill the player if not interrupted."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Curse Cloud",
+        "type": "Environmental Status Effect",
+        "description": "During Phase Two, four tall deacons will begin channeling, causing a curse meter to appear and fill rapidly. If the meter fills, the player is instantly killed.",
+        "damage_type": [
+          "Curse (Instant Death)"
+        ],
+        "recommended_response": "This is the encounter's primary 'soft enrage' mechanic and must be interrupted. A single physical blow to any of the four casting deacons will stagger them and halt the process.",
+        "notes": "Failure to identify and interrupt these casters is the most common cause of failure in the fight."
+      },
+      {
+        "name": "Large Curse Orb / Deep Soul Projectile",
+        "type": "Ranged Sorcery",
+        "description": "In Phase Two, Archdeacon Royce, often assisted by others, conjures a large, slow-moving ball of dark energy that aggressively tracks the player.",
+        "damage_type": [
+          "Dark"
+        ],
+        "recommended_response": "This projectile pierces through all obstacles, including pillars. Hiding is not viable; it must be avoided with a well-timed dodge roll just before impact.",
+        "notes": "Inflicts massive Dark damage."
+      },
+      {
+        "name": "Force",
+        "type": "Defensive Miracle",
+        "description": "The heavy, 'Fat Deacons' that act as bodyguards in Phase Two can cast the Force miracle, generating an invisible shockwave around them.",
+        "damage_type": [
+          "Stamina"
+        ],
+        "recommended_response": "Create space when they prepare to cast.",
+        "notes": "This crowd-control ability knocks the player down, breaking combos and creating openings for the mob to attack."
+      }
+    ],
+    "resistances": {
+      "physical": "Highly vulnerable to Thrust damage (-34%). Also vulnerable to Slash (-23%) and Standard (-20%) damage. Resistant to Strike damage (18%).",
+      "elemental": "Highly resistant to Magic (44%) and Dark (44%). Neutral to Fire. Slightly vulnerable to Lightning.",
+      "auxiliary": "Susceptible to Bleed, Poison/Toxic, and Frost."
+    },
+    "rewards": {
+      "souls": {
+        "NG": 13000,
+        "NG+": 39000,
+        "NG+2": 42900
+      },
+      "items": [
+        {
+          "condition": "Guaranteed drop upon defeat.",
+          "items": [
+            "Soul of the Deacons of the Deep",
+            "Small Doll"
+          ]
+        },
+        {
+          "condition": "Found on a corpse in the boss arena after reloading the area.",
+          "items": [
+            "Archdeacon Set"
+          ]
+        },
+        {
+          "condition": "The Soul of the Deacons can be given to Ludleth of Courland for Soul Transposition.",
+          "items": [
+            "Deep Soul",
+            "Cleric's Candlestick"
+          ]
+        }
+      ]
+    },
+    "strategy": {
+      "general": [
+        "The fight is a 'knowledge check' where preparation and specific tools are more important than pure combat skill.",
+        "An aggressive, forward-pressing strategy is required to overcome the healing and curse mechanics of Phase Two.",
+        "The consumable item Alluring Skulls is the single most powerful tool for this encounter, as it distracts the main mob and leaves the primary target isolated and vulnerable."
+      ],
+      "melee_build": [
+        "Weapons with wide, horizontal sweeping attacks (Greatswords, Ultra Greatswords) are highly recommended for crowd control.",
+        "Applying Carthus Rouge to a fast-hitting weapon to inflict Bleed is an extremely effective strategy for bursting down the main target."
+      ],
+      "ranged_build": [
+        "This encounter is notoriously difficult for Sorcerers and Dark magic users due to the boss's high resistances.",
+        "The sorcery Pestilent Mist is a standout option, as its damage-over-time cloud bypasses resistances entirely.",
+        "Pyromancy is a viable option due to the boss's neutral resistance to Fire. Area-of-effect spells like Chaos Bed Vestiges are effective."
+      ],
+      "coop": [
+        "Up to three NPC phantoms can be summoned for this fight: Anri of Astora, Horace the Hushed, and Sirris of the Sunless Realms.",
+        "A 'divide and conquer' strategy works well, with one player handling crowd control while the others focus on the main target."
+      ]
+    },
+    "theories": [
+      "The 'Deep' is theorized to be a force related to, but distinct from, the Abyss. It is associated with stillness, water, and pressure, suggesting a form of Dark centered on stagnation rather than the chaotic life of the Abyss.",
+      "The boss's divisive reputation as both 'easy' and 'bad' stems from its design as a 'knowledge check.' A player with the right tools (Alluring Skulls, sweeping weapons) will find it trivial, while one without will find it a frustrating mob gank."
+    ],
+    "notes": [
+      "Victory is mandatory for game progression, as the Small Doll is required to enter Irithyll of the Boreal Valley.",
+      "The core mechanic of a single, shared soul (the red aura) that jumps between disposable bodies is a powerful metaphor for the Deacons' loss of individuality to a singular, corrupted faith.",
+      "The entire encounter is a piece of narrative theater, where the player puts to rest a mindless mob that is pathetically guarding an empty coffin, as their master Aldrich has long since departed for Anor Londo."
+    ]
+  },
+  {
+    "name": "Abyss Watchers",
+    "location": "Farron Keep",
+    "type": "duo_boss",
+    "is_optional": false,
+    "is_DLC": false,
+    "lore": {
+      "title": "The Undead Legion of Farron",
+      "description": "The Abyss Watchers are the Undead Legion of Farron, an order formed to continue the legacy of Knight Artorias the Abysswalker. Bound by a ritual of partaking in 'wolf blood,' their souls are linked into a single hive-mind consciousness. Their unwavering purpose was to seek out and destroy any trace of the Abyss. As Lords of Cinder, they linked the First Flame but, upon resurrection, forsook their thrones to continue their hunt. They found their own ranks corrupted by the Abyss, trapping them in an endless, tragic internal war against each other.",
+      "connections": [
+        "They are the spiritual heirs to Knight Artorias the Abysswalker from the age of Dark Souls 1.",
+        "Their shared soul is called the 'Soul of the Blood of the Wolf,' a direct homage to Artorias's title as the Wolf Knight and his bond with Sif.",
+        "They are one of the five resurrected Lords of Cinder that the Ashen One must defeat to return to their thrones.",
+        "The presence of a red-eyed Watcher in the first phase, along with their endless infighting, is a sign of their corruption by the Abyss they swore to destroy."
+      ]
+    },
+    "enemies": {
+      "Abyss Watchers": {
+        "hp": {
+          "ng": 1548,
+          "ng_plus": 3936
+        },
+        "description": "A legion of warriors sharing a single health pool who fight with a fluid and relentlessly aggressive style using a greatsword and dagger. The first phase is a chaotic brawl against multiple Watchers, while the second phase is an intense one-on-one duel against a single, empowered Lord of Cinder imbued with fire."
+      }
+    },
+    "phase_logic": [
+      {
+        "trigger": "Phase 1: The Legion's Brawl",
+        "effect": "The fight begins against a single main Abyss Watcher. After about 20 seconds, a second hostile Watcher spawns. After another 20 seconds, a third Watcher with glowing red eyes spawns, who is hostile to everyone, including the other Watchers. The non-boss Watchers will respawn after being defeated."
+      },
+      {
+        "trigger": "Phase 2: The Soul of Cinder",
+        "effect": "Upon depleting the shared health bar, a cutscene triggers. The last Watcher standing absorbs the power of his fallen brethren, resurrecting as a single Lord of Cinder with a fully restored health bar. His body and sword are now imbued with fire, and his attacks are more aggressive and leave trails of flame."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Leaping Slam Combo",
+        "type": "Melee Combo",
+        "description": "A multi-hit combo, often initiated with a dashing sweep, followed by a spin, and culminating in a dramatic forward flip and a powerful downward slam.",
+        "damage_type": [
+          "Physical",
+          "Fire (Phase 2)"
+        ],
+        "recommended_response": "Roll through the initial dash/spin, then move or roll behind the Watcher as they begin their flip. The long recovery after the slam provides the largest and safest window for a guaranteed backstab or multiple charged attacks.",
+        "notes": "This is the most important attack to learn for punishing the boss."
+      },
+      {
+        "name": "Ground Scrape Dash",
+        "type": "Melee",
+        "description": "The Watcher slides forward, dragging their sword along the ground, which kicks up sparks and dust.",
+        "damage_type": [
+          "Physical",
+          "Fire (Phase 2)"
+        ],
+        "recommended_response": "Do not roll backwards. Roll sideways through the slide to end up behind the Watcher for a punish window.",
+        "notes": "In Phase 2, this attack leaves a dangerous trail of fire on the ground."
+      },
+      {
+        "name": "Lunging Thrust",
+        "type": "Melee",
+        "description": "The Watcher dashes a long distance across the arena, ending in a powerful forward thrust.",
+        "damage_type": [
+          "Physical"
+        ],
+        "recommended_response": "Dodge sideways just as the lunge begins. A well-timed roll can position the player for a backstab.",
+        "notes": "This attack is parryable and has a long recovery."
+      }
+    ],
+    "resistances": {
+      "physical": "Standard resistance to all physical types.",
+      "elemental": "Weak to Lightning (-12% absorption). Highly resistant to Dark (35%).",
+      "auxiliary": "Susceptible to Bleed and Frost. Immune to Poison and Toxic."
+    },
+    "rewards": {
+      "souls": {
+        "NG": 18000,
+        "NG+": 72000,
+        "NG+2": 79200
+      },
+      "items": [
+        {
+          "condition": "Guaranteed drop upon defeat.",
+          "items": [
+            "Cinders of a Lord",
+            "Soul of the Blood of the Wolf"
+          ]
+        },
+        {
+          "condition": "The Soul of the Blood of the Wolf can be given to Ludleth of Courland for Soul Transposition.",
+          "items": [
+            "Farron Greatsword",
+            "Wolf Knight's Greatsword"
+          ]
+        },
+        {
+          "condition": "Becomes available for purchase from the Shrine Handmaid after the boss is defeated.",
+          "items": [
+            "Undead Legion Armor Set"
+          ]
+        }
+      ]
+    },
+    "strategy": {
+      "general": [
+        "The fight is a 'skill check' that tests stamina management, crowd control, and the ability to identify punish windows.",
+        "Patience is key; do not get greedy with attacks. Always leave enough stamina for at least one dodge.",
+        "Dodging into and around attacks is generally more effective than rolling backward."
+      ],
+      "melee_build": [
+        "The most reliable strategy is to 'fish for backstabs' by baiting the Leaping Slam Combo and getting behind the boss during its long recovery.",
+        "Heavy weapons can stagger the Watchers, and a fully charged heavy attack can often knock them to the ground.",
+        "Many of their standard sword swings are parryable, offering a high-skill path to victory."
+      ],
+      "ranged_build": [
+        "In Phase 1, use the chaos to your advantage by letting the red-eyed Watcher distract the main boss, creating a large window to cast spells.",
+        "In Phase 2, bait a long combo, create distance, and cast a powerful spell during the recovery animation. Lightning-based spells are most effective."
+      ],
+      "coop": [
+        "Several NPC phantoms can be summoned, including Black Hand Gotthard, Sirris of the Sunless Realms, Londor Pale Shade, and Yellowfinger Heysel (quest progression required).",
+        "Cooperative play allows players to 'trade aggro,' making it much easier to land high-damage backstabs while the boss is distracted."
+      ]
+    },
+    "theories": [
+      "The most accepted theory for their infighting is that they have been corrupted by the Abyss they swore to fight, and their sacred duty now compels them to destroy the Abyss they perceive within each other.",
+      "Their proximity to the Catacombs of Carthus and the Abyssal High Lord Wolnir may have been the catalyst for their corruption.",
+      "Their unique fighting style (greatsword and dagger) may be a historical misinterpretation of Artorias's legend, as he only fought one-handed because his shield arm was broken."
+    ],
+    "notes": [
+      "The Abyss Watchers are the first of the resurrected Lords of Cinder that the player must defeat.",
+      "The fight is a masterclass in narrative storytelling through gameplay, with the chaotic first phase representing their fractured legion and the second phase representing their unified soul as a Lord of Cinder.",
+      "The respectful 'Legion Etiquette' gesture the main Watcher performs at the start of the fight is a solemn salute to a worthy opponent."
+    ]
+  },
+  {
+    "name": "Old Demon King",
+    "location": "Smouldering Lake",
+    "type": "solo_boss",
+    "is_optional": true,
+    "is_DLC": false,
+    "lore": {
+      "title": "The Last Witness of Izalith",
+      "description": "The Old Demon King is the 'last living witness of the Chaos of Izalith,' a survivor of the cataclysm that birthed all demons. With the Bed of Chaos destroyed in a preceding age, the demon race has been in a state of terminal decline. The King represents the final, sorrowful chapter of that story—a forgotten monarch with no kingdom, waiting alone in a vast mausoleum filled with the corpses of his people, guarding the last vestiges of the Chaos Flame.",
+      "connections": [
+        "He is one of the last surviving demons from the age of the Witch of Izalith and the Bed of Chaos.",
+        "As a Demon, he is mechanically vulnerable to all Black Knight weaponry, a direct lore link to the ancient war between Gwyn's knights and the demons of Izalith.",
+        "His arena is a tomb containing the corpses of identifiable demon species from the first Dark Souls, such as Taurus and Capra Demons, providing a tangible link between the games.",
+        "His soul can be transposed into the Chaos Bed Vestiges pyromancy, a spell directly born from the Bed of Chaos."
+      ]
+    },
+    "enemies": {
+      "Old Demon King": {
+        "hp": {
+          "ng": 5301,
+          "ng_plus": 7745
+        },
+        "description": "A massive, ancient demon wielding the Old King's Great Hammer. He appears weary and ponderous, but his attacks deal immense physical and fire damage. The fight is a battle of attrition that progresses through three distinct phases, with each stage reflecting his growing desperation and the final extinguishment of his fading flame."
+      }
+    },
+    "phase_logic": [
+      {
+        "trigger": "Phase 1 (<100% HP): The Withering King",
+        "effect": "In his initial state, the Old Demon King is slow, and his attacks are heavily telegraphed, rewarding players who can identify and punish his long recovery animations."
+      },
+      {
+        "trigger": "Phase 2 (<70% HP): Rekindled Fury",
+        "effect": "He ignites his body with additional flame, becoming more aggressive and gaining access to powerful new area-of-effect (AoE) and ranged attacks, such as Ring of Fire and Summon Meteors."
+      },
+      {
+        "trigger": "Phase 3 (<20% HP): The Final Embers",
+        "effect": "Near death, he collapses and charges a massive, suicidal fire explosion. If he survives, his internal flame is extinguished, and he is left barely able to move, attempting only feeble swipes until the player delivers the final blow."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Summon Meteors",
+        "type": "Ranged AoE",
+        "description": "He holds his hammer aloft and twirls it, summoning a volley of fireballs that rains down from the ceiling, tracking the player's position.",
+        "damage_type": [
+          "Fire"
+        ],
+        "recommended_response": "Sprint away from the impact zones. The large piles of demon corpses in the arena can be used as effective cover.",
+        "notes": "Used only in Phase 2. He is vulnerable to attack while casting."
+      },
+      {
+        "name": "Ring of Fire",
+        "type": "AoE",
+        "description": "He strikes the ground with his hammer, conjuring a circular wall of flame that either expands outward from his position or contracts inward from the edge of the arena.",
+        "damage_type": [
+          "Fire"
+        ],
+        "recommended_response": "The ring can be dodged by rolling through it with correct timing. Alternatively, create distance and wait for it to dissipate.",
+        "notes": "Used only in Phase 2."
+      },
+      {
+        "name": "Final Explosion",
+        "type": "AoE",
+        "description": "Triggered when he is near death. He collapses to his knees and, after a ~5-second charge, unleashes a massive, devastating fire explosion covering a huge area around him.",
+        "damage_type": [
+          "Fire"
+        ],
+        "recommended_response": "As soon as he kneels and begins to glow, sprint directly away from him until you are at a safe distance. Do not attempt to attack.",
+        "notes": "This attack often results in an instant kill for any player caught within the blast."
+      },
+      {
+        "name": "Lava Vomit",
+        "type": "Ranged",
+        "description": "He rears his head back and spews a stream of lava in a sweeping arc, leaving a damaging pool on the ground.",
+        "damage_type": [
+          "Fire"
+        ],
+        "recommended_response": "As soon as the animation begins, run to his side and attack his leg/body.",
+        "notes": "This is one of the largest and safest punish windows in the fight."
+      }
+    ],
+    "resistances": {
+      "physical": "Vulnerable to Strike damage. Resistant to Slash damage.",
+      "elemental": "Extremely high resistance to Fire (78%). Weak against Dark.",
+      "auxiliary": "Immune to Bleed and Frostbite. Susceptible to Poison and Toxic."
+    },
+    "rewards": {
+      "souls": {
+        "NG": 25000,
+        "NG+": 56250,
+        "NG+2": 61876
+      },
+      "items": [
+        {
+          "condition": "Guaranteed drop upon defeat.",
+          "items": [
+            "Soul of the Old Demon King"
+          ]
+        },
+        {
+          "condition": "The Soul of the Old Demon King can be given to Ludleth of Courland for Soul Transposition.",
+          "items": [
+            "Chaos Bed Vestiges",
+            "Old King's Great Hammer"
+          ]
+        },
+        {
+          "condition": "If the NPC summon Great Swamp Cuculus survives the fight, these items will appear in the Undead Settlement.",
+          "items": [
+            "Cornyx's Set",
+            "Spotted Whip"
+          ]
+        }
+      ]
+    },
+    "strategy": {
+      "general": [
+        "The most effective strategy is to stay close to the Old Demon King and attempt to get behind him to attack his tail or legs.",
+        "Patience is key; deliver one to three hits during his recovery animations, then retreat to a safe distance to bait the next attack.",
+        "Use the large piles of demon corpses in the arena for cover, particularly against his Summon Meteors attack."
+      ],
+      "melee_build": [
+        "Bait his slow, punishable attacks like Lava Vomit and Slow Dragging Sweep to create large openings.",
+        "Black Knight weapons are an optimal choice due to their innate 20% bonus damage against demons."
+      ],
+      "ranged_build": [
+        "The fight is considered one of the easiest in the game for a pure sorcerer, who can maintain a safe distance and constantly cast spells.",
+        "Pyromancers should use their Dark flame options, like Black Fire Orb, due to his extreme fire resistance.",
+        "The Storyteller's Staff's weapon art, 'Poison Spores,' is an exceptionally powerful exploit; a single application can drain the vast majority of his health."
+      ],
+      "coop": [
+        "Two NPC phantoms can be summoned: Great Swamp Cuculus (a pyromancer who uses poison) and Knight Slayer Tsorig (a powerful melee tank)."
+      ]
+    },
+    "theories": [
+      "One popular fan theory posits that the Old Demon King was once the husband of the Witch of Izalith, and thus the patriarch of the demon race.",
+      "The Demon Prince, encountered in The Ringed City DLC, is speculated to be the Old Demon King's son and heir, though the lore is ambiguous."
+    ],
+    "notes": [
+      "This is an optional boss located in the hidden Smouldering Lake area.",
+      "He can be staggered and made vulnerable to a visceral attack by dealing sufficient damage to his head.",
+      "His three-phase combat behavior is a narrative arc in itself, representing a slow decline from a weary king to a desperate combatant, before a final, suicidal burst of flame leaves him helpless."
+    ]
+  },
+  {
+    "name": "High Lord Wolnir",
+    "location": "Catacombs of Carthus",
+    "type": "solo_boss",
+    "is_optional": false,
+    "is_DLC": false,
+    "lore": {
+      "title": "The Conqueror of Carthus",
+      "description": "High Lord Wolnir was a ruthless conqueror from the desert kingdom of Carthus who, in an overwhelming fear of his own mortality, sought to 'outlive them all' by force. His obsession led him to embrace the Abyss, which ultimately consumed him and his kingdom. He is now trapped in a void of 'true darkness,' clinging to three golden bracelets stripped from the corpses of clerics. These holy artifacts are his only source of comfort and his only tether to reality, preventing the Abyss from completely consuming him.",
+      "connections": [
+        "He was the High Lord who unified the crowns of the desert kingdom of Carthus.",
+        "He succumbed to the Abyss, discovering dark pyromancies like Black Serpent in the process.",
+        "A prominent theory suggests the Abyss Watchers, whose fortress lies directly above the Catacombs, were the ones who defeated Wolnir's kingdom and sealed him away due to his Abyssal corruption.",
+        "The boss fight is a uniquely cruel act where the player must destroy his sacred bracelets, condemning him to be fully consumed by the Abyss he desperately fears."
+      ]
+    },
+    "enemies": {
+      "High Lord Wolnir": {
+        "hp": {
+          "ng": "N/A (Gimmick-based)",
+          "ng_plus": "N/A (Gimmick-based)"
+        },
+        "description": "A colossal skeleton adorned with a massive crown and three golden bracelets. He emerges from a dark abyss, with only his upper torso, arms, and head visible. The fight is a 'gimmick' battle where the player must destroy the three bracelets on his arms. Each shattered bracelet inflicts damage equal to one-third of his total maximum health. His main body is highly resistant to damage."
+      }
+    },
+    "phase_logic": [
+      {
+        "trigger": "Dynamic Escalation",
+        "effect": "The fight does not have traditional health-gated phases. Instead, its difficulty escalates over time and as bracelets are destroyed. The longer the fight continues, the more likely Wolnir is to summon waves of skeletons. After one or two bracelets are broken, he may summon his Holy Sword, granting him new, more powerful attacks."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Dark Breath",
+        "type": "Ranged AoE",
+        "description": "Wolnir raises his head high into the air before spewing a massive, billowing cloud of black smoke that travels forward.",
+        "damage_type": [
+          "Dark"
+        ],
+        "recommended_response": "As soon as his head rises, sprint backwards to outrun the cloud. A small, but risky, safe spot exists directly under his chin.",
+        "notes": "This is his most lethal attack, dealing extremely high damage over time."
+      },
+      {
+        "name": "Summon Sword",
+        "type": "Buff / New Moveset",
+        "description": "Wolnir raises his right arm and conjures his Holy Sword, granting him new, more powerful attacks with significantly increased range.",
+        "damage_type": [],
+        "recommended_response": "Be prepared to dodge wider, more dangerous swings. Destroying the bracelet on his right arm first can prevent this move entirely.",
+        "notes": "Typically triggered after one or two bracelets are broken."
+      },
+      {
+        "name": "Summon Skeletons",
+        "type": "Minions",
+        "description": "Wolnir raises his left hand, which glows with dark energy, and slams it down, summoning a wave of skeletons.",
+        "damage_type": [],
+        "recommended_response": "Skeletons can often be ignored, as Wolnir's own sweeping attacks will frequently kill them. If they become overwhelming, they must be dealt with.",
+        "notes": "The type and number of skeletons increase as the fight progresses."
+      },
+      {
+        "name": "Dark Fog",
+        "type": "Environmental",
+        "description": "A passive, damaging aura of dark mist that surrounds Wolnir's ribcage and lower body.",
+        "damage_type": [
+          "Dark"
+        ],
+        "recommended_response": "Maintain distance from his torso at all times to avoid taking rapid damage over time.",
+        "notes": "This passive damage punishes players for getting too close to his main body."
+      }
+    ],
+    "resistances": {
+      "physical": "Resistant to Slash and Thrust. Vulnerable to Strike.",
+      "elemental": "Extremely ineffective against Dark (70% absorption) and ineffective against Lightning (40%). Vulnerable to Magic.",
+      "auxiliary": "Immune to Bleed, Poison/Toxic, and Frost.",
+      "special": "As an Undead and Abyssal enemy, he takes 20% bonus damage from Blessed weapons and 20% bonus damage from the Farron Greatsword and Wolf Knight's Greatsword."
+    },
+    "rewards": {
+      "souls": {
+        "NG": 22000,
+        "NG+": 86000,
+        "NG+2": 96800
+      },
+      "items": [
+        {
+          "condition": "Guaranteed drop upon defeat.",
+          "items": [
+            "Soul of High Lord Wolnir"
+          ]
+        },
+        {
+          "condition": "Found in the boss arena after the fight.",
+          "items": [
+            "Grave Warden Pyromancy Tome"
+          ]
+        },
+        {
+          "condition": "The Soul of High Lord Wolnir can be given to Ludleth of Courland for Soul Transposition.",
+          "items": [
+            "Wolnir's Holy Sword",
+            "Black Serpent"
+          ]
+        },
+        {
+          "condition": "Becomes available for purchase from the Shrine Handmaid after the boss is defeated.",
+          "items": [
+            "Wolnir's Crown"
+          ]
+        }
+      ]
+    },
+    "strategy": {
+      "general": [
+        "The core strategy is to destroy Wolnir's three golden bracelets as quickly as possible. Focus all damage on them.",
+        "Do not use the lock-on feature, as it makes it difficult to target the bracelets and can cause severe camera instability.",
+        "Stay close to his arms but far enough from his torso to avoid taking constant damage from his passive Dark Fog."
+      ],
+      "melee_build": [
+        "Target the single bracelet on Wolnir's right arm (player's left) first. He summons his sword into this hand, and destroying its bracelet first prevents him from using his more dangerous sword attacks.",
+        "Use weapons with vertical or overhead attacks to reliably hit the bracelets. Exploit his weaknesses by using a Blessed-infused Strike weapon."
+      ],
+      "ranged_build": [
+        "This fight is challenging for casters as projectiles can miss the bracelets' small hitboxes. Spells with a wide area like Soul Greatsword are more reliable.",
+        "The pyromancy Pestilent Mist can be used to kill Wolnir without ever waking him up by carefully casting it near his dormant arms before the fight begins."
+      ],
+      "coop": [
+        "Summoning other players can make the fight more difficult. While it divides Wolnir's attention, it significantly increases the health of the bracelets, prolonging the fight and making it more likely he will use his more dangerous late-phase attacks."
+      ]
+    },
+    "theories": [
+      "A prevalent theory suggests the Abyss Watchers were the ones who defeated Wolnir's kingdom of Carthus and sealed him in the goblet, explaining the geographical proximity of Farron Keep and the Catacombs.",
+      "Unused game content reveals Wolnir was originally planned to be the boss of the Profaned Capital. His relocation to the Catacombs refocused his narrative on his fall to the Abyss."
+    ],
+    "notes": [
+      "The fight is initiated by touching a goblet on an altar, which transports the player to the Abyss.",
+      "Wolnir's substantial health pool is a misdirection; the fight is won by breaking his three bracelets, each of which deals 33.3% of his max HP as damage when shattered.",
+      "The fight is a 'soft enrage' DPS race; the longer it takes, the more skeletons he will summon and the more likely he is to use his powerful Holy Sword."
+    ]
+  },
+  {
+    "name": "Pontiff Sulyvahn",
+    "location": "Irithyll of the Boreal Valley",
+    "type": "solo_boss",
+    "is_optional": false,
+    "is_DLC": false,
+    "lore": {
+      "title": "The Tyrant of the Boreal Valley",
+      "description": "Pontiff Sulyvahn was a sorcerer born in the Painted World of Ariandel. Driven by a burning ambition, he left his 'frigid homeland' and discovered the Profaned Capital and its unfading flame. This discovery fueled his ambition, leading him to infiltrate the Darkmoon covenant, imprison its leader Gwyndolin, and declare himself Pontiff, the supreme ruler of Irithyll. A master manipulator, Sulyvahn orchestrated many of the game's key events, including guiding Aldrich to Anor Londo to devour the gods.",
+      "connections": [
+        "He was born in the Painted World of Ariandel but left in his youth.",
+        "He discovered the Profaned Flame and harnessed its power, an event represented by his Profaned Greatsword.",
+        "He usurped power in Irithyll, imprisoning Dark Sun Gwyndolin and manipulating Aldrich, Devourer of Gods.",
+        "He created the Outrider Knights, such as Vordt and the Dancer, by giving them bewitched rings that slowly transformed them into mindless, frenzied beasts."
+      ]
+    },
+    "enemies": {
+      "Pontiff Sulyvahn": {
+        "hp": {
+          "ng": 5106,
+          "ng_plus": 7777
+        },
+        "description": "A tall, imposing figure who dual-wields two greatswords: the fiery Profaned Greatsword in his right hand and the magical Greatsword of Judgment in his left. He is exceptionally aggressive, utilizing long, sweeping combos with deceptive, delayed timing designed to punish players who panic-roll."
+      }
+    },
+    "phase_logic": [
+      {
+        "trigger": "Phase One (100% -> ~50% HP)",
+        "effect": "The fight begins as a relentless one-on-one duel. Sulyvahn attacks with long, aggressive combos, testing the player's stamina management and defensive timing. He is highly vulnerable to being parried in this phase."
+      },
+      {
+        "trigger": "Phase Two (Below ~50% HP)",
+        "effect": "Sulyvahn kneels and sprouts dark, branch-like wings before summoning a spectral clone of himself. The clone telegraphs Sulyvahn's attacks, performing each move slightly before the real Pontiff mimics it, forcing the player to track two targets and react to overlapping attacks."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Opening Lunge",
+        "type": "Melee",
+        "description": "From a distance, Sulyvahn leaps forward with a sweeping horizontal slash from his Profaned Greatsword. He always begins the fight with this move.",
+        "damage_type": [
+          "Physical",
+          "Fire"
+        ],
+        "recommended_response": "This is the most reliable parry in the fight. It can also be dodged by rolling forward and to his left.",
+        "notes": "Used only at the start of the fight."
+      },
+      {
+        "name": "Five-Hit Combo",
+        "type": "Melee Combo",
+        "description": "A long, aggressive combo starting with a swing from the Profaned Greatsword, followed by multiple slashes from both blades.",
+        "damage_type": [
+          "Physical",
+          "Fire",
+          "Magic"
+        ],
+        "recommended_response": "Punishes backward rolling severely. Stay close and roll into/around him to cause some swings to miss.",
+        "notes": ""
+      },
+      {
+        "name": "Summon Clone",
+        "type": "Utility",
+        "description": "Raises the Greatsword of Judgment to his chest, summoning a spectral copy of himself to begin Phase 2.",
+        "damage_type": [],
+        "recommended_response": "This is a major damage opportunity. Attack relentlessly during this animation to damage both Sulyvahn and the nascent clone, potentially killing the clone before it becomes active.",
+        "notes": ""
+      },
+      {
+        "name": "Flying Slam",
+        "type": "Melee",
+        "description": "Sulyvahn and his clone fly into the air and slam down with their Profaned Greatswords.",
+        "damage_type": [
+          "Physical",
+          "Fire"
+        ],
+        "recommended_response": "Dodge forward as they descend. The clone attacks first, telegraphing the timing for the main Pontiff's attack.",
+        "notes": "Used only in Phase 2."
+      }
+    ],
+    "resistances": {
+      "physical": "Weak to Thrust damage (10% absorption).",
+      "elemental": "Weak to Lightning (10%). Resistant to Magic (30%).",
+      "auxiliary": "Resistant to all status effects (Poison, Toxic, Bleed, Frost). Applying them is considered inefficient."
+    },
+    "rewards": {
+      "souls": {
+        "NG": 28000,
+        "NG+": 69300,
+        "NG+2": 92401
+      },
+      "items": [
+        {
+          "condition": "Guaranteed drop upon defeat.",
+          "items": [
+            "Soul of Pontiff Sulyvahn"
+          ]
+        },
+        {
+          "condition": "The Soul of Pontiff Sulyvahn can be given to Ludleth of Courland for Soul Transposition.",
+          "items": [
+            "Greatsword of Judgment",
+            "Profaned Greatsword"
+          ]
+        }
+      ]
+    },
+    "strategy": {
+      "general": [
+        "Parrying is Sulyvahn's most significant vulnerability and the most effective way to control the fight. His opening attack is the easiest to learn.",
+        "Contrary to instinct, the safest place to be is extremely close to Sulyvahn, circle-strafing to his right side (the player's left).",
+        "In Phase 2, the clone will always attack slightly before the real Sulyvahn, telegraphing his next move."
+      ],
+      "melee_build": [
+        "A small shield like the Buckler offers the most generous timing for parries.",
+        "For a non-parry approach, a shield with high stability and strong Fire/Magic resistance (like the Dragon Crest Shield) is invaluable for mitigating chip damage."
+      ],
+      "ranged_build": [
+        "The pyromancy Great Chaos Fire Orb is exceptionally effective, as the lava pool it leaves can damage both Sulyvahn and his clone simultaneously.",
+        "The miracle Vow of Silence can prevent Sulyvahn from summoning his clone if timed correctly.",
+        "Exploit his weakness to Lightning with miracles like Sunlight Spear."
+      ],
+      "coop": [
+        "Three NPC phantoms can be summoned: Black Hand Gotthard, Anri of Astora, and the Londor Pale Shade (quest progression required).",
+        "Summons are invaluable for drawing Sulyvahn's aggression ('aggro split'), creating crucial breathing room to heal, buff, or attack him from behind."
+      ]
+    },
+    "theories": [
+      "A well-supported theory posits Sulyvahn as the true arch-villain of the game, a master manipulator who orchestrated Aldrich's ascension, convinced Prince Lothric to abandon his duty, and seized control of the Profaned Capital.",
+      "Unused game content suggests Sulyvahn and Aldrich were originally conceived as a single character, a final boss known as the 'Old King of the Eclipse'."
+    ],
+    "notes": [
+      "Pontiff Sulyvahn is a mandatory boss who serves as the gateway to Anor Londo and the latter half of the game.",
+      "His dual swords represent his life story: the magical Greatsword of Judgment for his deceptive past, and the fiery Profaned Greatsword for the ambition he later discovered.",
+      "While his clone is active in Phase 2, Sulyvahn takes 2.5 times the normal amount of poise damage, making him significantly easier to stagger."
+    ]
+  },
+  {
+    "name": "Aldrich, Devourer of Gods",
+    "location": "Anor Londo",
+    "type": "solo_boss",
+    "is_optional": false,
+    "is_DLC": false,
+    "lore": {
+      "title": "The Saint of the Deep",
+      "description": "Aldrich was once a proper cleric who developed a profane habit of devouring men. This cannibalism caused him to bloat and liquefy into a sentient mass of dark sludge. He had prophetic visions of a coming 'Age of the Deep Sea' and was revered as a saint by the clergy of the Cathedral of the Deep. As a Lord of Cinder resurrected to link the Flame, he instead abandoned his throne and traveled to Anor Londo to consume the remaining gods, hoping to gain enough power to usher in his dark, stagnant age.",
+      "connections": [
+        "He is one of the five resurrected Lords of Cinder that the Ashen One must defeat.",
+        "He was guided to Anor Londo by Pontiff Sulyvahn, who captured Dark Sun Gwyndolin and fed the god to Aldrich.",
+        "His combat moveset is a corrupted archive of the beings he has consumed or dreamed of, including Dark Sun Gwyndolin (arrow volleys), Gravelord Nito (Gravelord Sword), and Crossbreed Priscilla (Lifehunt Scythe).",
+        "It is strongly theorized that he consumed Executioner Smough upon his return to Anor Londo, as Smough's armor becomes available for purchase only after Aldrich's defeat."
+      ]
+    },
+    "enemies": {
+      "Aldrich, Devourer of Gods": {
+        "hp": {
+          "ng": 4727,
+          "ng_plus": 6126
+        },
+        "description": "Aldrich's true form is a viscous, black sludge teeming with skeletal remains. The humanoid figure that rises from this mass is not Aldrich himself, but the half-eaten, puppeted corpse of Dark Sun Gwyndolin, which he uses to channel powerful magic. The fight takes place in the iconic former boss room of Ornstein and Smough."
+      }
+    },
+    "phase_logic": [
+      {
+        "trigger": "Phase 1 (100% to ~70% HP)",
+        "effect": "Aldrich employs his foundational moveset, including basic Soul Spears, Homing Soulmass, and a non-tracking version of his Moonlight Volley arrow rain."
+      },
+      {
+        "trigger": "Phase 2 (Below ~70% HP)",
+        "effect": "Aldrich becomes wreathed in flames, causing his melee attacks to deal additional Fire damage and leave trails of fire on the ground. He becomes more aggressive, and his Moonlight Volley now actively tracks the player's movement for a much longer duration. He also gains the Lifehunt Scythe attack in this phase."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Moonlight Volley (Tracking)",
+        "type": "Magic",
+        "description": "He forms the Darkmoon Bow and fires an arrow high into the air, creating a dense volley of magical arrows that actively and relentlessly tracks the player's position for 10-12 seconds or more.",
+        "damage_type": [
+          "Magic"
+        ],
+        "recommended_response": "This is his most dangerous attack. Evasion requires continuous movement; do not stop sprinting. Run in wide, sweeping arcs to outpace the arrows. Be vigilant for follow-up Soul Spears while running.",
+        "notes": "This tracking version is only used in Phase 2."
+      },
+      {
+        "name": "Soul Spear",
+        "type": "Magic",
+        "description": "Wielding Gwyndolin's power, he casts a large, fast-moving magical projectile. He will frequently cast a second Soul Spear immediately after the first.",
+        "damage_type": [
+          "Magic"
+        ],
+        "recommended_response": "The projectile is fast but travels in a straight line. Dodge roll laterally just as he thrusts the catalyst forward. Always be prepared to dodge a second time.",
+        "notes": ""
+      },
+      {
+        "name": "Lifehunt Scythe",
+        "type": "Magic",
+        "description": "His catalyst glows with a dark red aura as he summons a spectral scythe and performs a wide, two-part spinning attack.",
+        "damage_type": [
+          "Magic"
+        ],
+        "recommended_response": "The wind-up is long and distinct. Dodge backwards to avoid the first, wider spin, then roll forward through the second, tighter spin to get into a position to punish him.",
+        "notes": "This attack restores a significant amount of Aldrich's HP if it connects. Used only in Phase 2."
+      },
+      {
+        "name": "Homing Soulmass",
+        "type": "Magic",
+        "description": "Summons a cluster of small, purple homing orbs above his head that fire sequentially at the player.",
+        "damage_type": [
+          "Magic"
+        ],
+        "recommended_response": "Upon seeing the cast, immediately rush Aldrich and attack. Most orbs will miss a moving target, and the few that connect deal negligible damage.",
+        "notes": "This is widely considered his weakest attack and the single best opportunity to be aggressive."
+      }
+    ],
+    "resistances": {
+      "physical": "Weak to Thrust attacks.",
+      "elemental": "Weak to Fire and Lightning. Resistant to Magic and Dark.",
+      "auxiliary": "Immune to Poison and Toxic. Resistant to Bleed and Frost.",
+      "special": "As an Abyssal entity, he takes 20% additional damage from the Farron Greatsword and the Wolf Knight's Greatsword."
+    },
+    "rewards": {
+      "souls": {
+        "NG": 50000,
+        "NG+": 150000,
+        "NG+2": 165001
+      },
+      "items": [
+        {
+          "condition": "Guaranteed drop upon defeat.",
+          "items": [
+            "Cinders of a Lord",
+            "Soul of Aldrich"
+          ]
+        },
+        {
+          "condition": "The Soul of Aldrich can be given to Ludleth of Courland for Soul Transposition.",
+          "items": [
+            "Darkmoon Longbow",
+            "Lifehunt Scythe"
+          ]
+        },
+        {
+          "condition": "Becomes available for purchase from the Shrine Handmaid after Aldrich is defeated.",
+          "items": [
+            "Smough's Set"
+          ]
+        }
+      ]
+    },
+    "strategy": {
+      "general": [
+        "The most critical principle is to maintain relentless pressure and stay close. Allowing distance gives him the freedom to use his deadliest magical attacks.",
+        "The safest position is directly beside or behind his long, slug-like tail, which keeps the player clear of his frontal melee swipes.",
+        "Exploit his elemental weaknesses by applying Charcoal Pine Resin (Fire) or Gold Pine Resin (Lightning) to your weapon."
+      ],
+      "melee_build": [
+        "Focus all attacks on his tail. While it takes slightly reduced damage, the immense gain in safety and consistent damage uptime make it the superior target.",
+        "The fight's design punishes caution. An aggressive, proactive strategy is required to force him into his more predictable melee moveset."
+      ],
+      "ranged_build": [
+        "This fight is challenging for sorcerers due to Aldrich's high magic resistance.",
+        "Pyromancers have a distinct advantage due to his fire weakness. Spells like Great Chaos Fire Orb deal substantial damage.",
+        "The miracle Vow of Silence is the ultimate hard counter, as it completely disables his entire magical arsenal, reducing him to a simple melee opponent."
+      ],
+      "coop": [
+        "There are no NPC summons available for this fight.",
+        "In co-op, 'aggro management' is key. One player can draw his attention while others attack his tail with impunity. This is especially useful for evading the tracking arrow volley in Phase 2, as it only targets one player."
+      ]
+    },
+    "theories": [
+      "Aldrich's Japanese name, 'Eldritch,' is a deliberate choice to invoke the cosmic, indescribable horror associated with H.P. Lovecraft.",
+      "His fight is a form of 'ludonarrative amalgamation,' where each of his major attacks is a corrupted version of a power stolen from legendary figures he has consumed (Gwyndolin, Nito, Priscilla).",
+      "A subtle theory suggests the still-conscious Gwyndolin is exerting minuscule control, intentionally firing the arrow volley upwards to give the player a brief window to react."
+    ],
+    "notes": [
+      "Aldrich is a mandatory Lord of Cinder boss, and his defeat is required to progress the main story.",
+      "His true form is the black sludge; the humanoid torso is the half-eaten body of Dark Sun Gwyndolin, which he uses as a puppet.",
+      "Unused game content suggests Aldrich and Pontiff Sulyvahn were originally conceived as a single character, the 'Old King of the Eclipse,' who may have been the game's final boss."
+    ]
+  },
+  {
+    "name": "Yhorm the Giant",
+    "location": "Profaned Capital",
+    "type": "solo_boss",
+    "is_optional": false,
+    "is_DLC": false,
+    "lore": {
+      "title": "The Reclusive Lord of the Profaned Capital",
+      "description": "Yhorm is the descendant of an ancient conqueror who was asked by the very people his line once subjugated to become their leader. He served as a dutiful protector, a 'one-man vanguard' for his people. However, this loyalty was not fully reciprocated, as they were 'quite insincere' in their acceptance of him. To save his people from the threat of the Profaned Flame, Yhorm sacrificed himself to link the Fire, becoming a Lord of Cinder. In a tragic irony, this act caused the Profaned Flame to incinerate all the human flesh in his capital, leaving him the sole survivor amidst the charred remains of his kingdom. Shattered by this failure, he forsook his duty as a Lord and retired to his throne to mourn.",
+      "connections": [
+        "He is one of the five resurrected Lords of Cinder that the Ashen One must defeat.",
+        "He was a 'dear friend' to Siegward of Catarina. Before leaving to link the Fire, Yhorm entrusted Siegward with a Storm Ruler greatsword, giving his friend the means to put him down should he ever stray from his path.",
+        "His kingdom, the Profaned Capital, was discovered by a young Pontiff Sulyvahn, and the 'unfading flame' within it was the catalyst for Sulyvahn's own burning ambition."
+      ]
+    },
+    "enemies": {
+      "Yhorm the Giant": {
+        "hp": {
+          "ng": 27822,
+          "ng_plus": 41149
+        },
+        "description": "A massive giant and a Lord of Cinder, Yhorm is a mandatory 'puzzle' or 'gimmick' boss. He possesses one of the largest health pools in the game and is highly resistant to conventional damage. Victory is achieved by using the Weapon Art of the Storm Ruler greatsword, a special weapon found in his arena."
+      }
+    },
+    "phase_logic": [
+      {
+        "trigger": "Phase 1 (100% - ~50% HP)",
+        "effect": "Yhorm attacks with slow, powerful, and wide-reaching swings from his Great Machete. His attacks are heavily telegraphed, providing windows to charge the Storm Ruler."
+      },
+      {
+        "trigger": "Phase 2 (Below ~50% HP)",
+        "effect": "Yhorm lets out a powerful 'Battle Cry' and enters his embered form. In this phase, his aggression increases, and his attacks are augmented with Fire damage, making them more dangerous."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Storm Ruler",
+        "type": "Gimmick",
+        "description": "The key to the fight is the Storm Ruler greatsword found on a corpse by Yhorm's throne. Its Weapon Art, 'Storm King,' can be charged for several seconds. When unleashed, it fires a massive blade of wind that deals catastrophic damage to Yhorm and staggers him.",
+        "damage_type": [
+          "Special"
+        ],
+        "recommended_response": "Stay close to Yhorm, often between his legs, as most of his attacks will miss, providing a safe window to charge the weapon. Approximately five successful hits are needed to defeat him.",
+        "notes": "This encounter is a direct homage to the Storm King boss from Demon's Souls, which uses the same mechanic."
+      },
+      {
+        "name": "Downward Smash",
+        "type": "Melee",
+        "description": "He raises his machete high overhead with one or two hands and slams it directly in front of him.",
+        "damage_type": [
+          "Physical",
+          "Fire (Phase 2)"
+        ],
+        "recommended_response": "Roll to either side or backwards. This attack has a long recovery, providing a large window to attack his head or arm, or to charge the Storm Ruler.",
+        "notes": ""
+      },
+      {
+        "name": "Machete Drag & Uppercut",
+        "type": "Melee",
+        "description": "Yhorm drags the tip of his machete along the ground as he charges forward, finishing with an upward swing.",
+        "damage_type": [
+          "Physical",
+          "Fire (Phase 2)"
+        ],
+        "recommended_response": "Roll sideways as he begins the final swing. The charge can be difficult to outrun.",
+        "notes": ""
+      }
+    ],
+    "resistances": {
+      "physical": "Resistant to Standard and Slash damage. Less resistant to Strike and Thrust.",
+      "head": "His head is a weak point, taking significantly more damage from all sources.",
+      "elemental": "Immune to Fire. Has a secondary weakness to Lightning.",
+      "auxiliary": "Immune to Bleed, Poison, Toxic, and Frost."
+    },
+    "rewards": {
+      "souls": {
+        "NG": 36000,
+        "NG+": 108000,
+        "NG+2": 118800
+      },
+      "items": [
+        {
+          "condition": "Guaranteed drop upon defeat.",
+          "items": [
+            "Cinders of a Lord",
+            "Soul of Yhorm the Giant"
+          ]
+        },
+        {
+          "condition": "The Soul of Yhorm the Giant can be given to Ludleth of Courland for Soul Transposition.",
+          "items": [
+            "Yhorm's Great Machete",
+            "Yhorm's Greatshield"
+          ]
+        }
+      ]
+    },
+    "strategy": {
+      "general": [
+        "This is a 'puzzle' boss fight. Immediately upon entering the arena, run to the throne at the far end and pick up the Storm Ruler greatsword.",
+        "Equip the Storm Ruler, two-hand it, and use its Weapon Art ('Storm King'). Hold the button to charge the blade for several seconds, then press an attack button to unleash a wind blast that deals massive damage and staggers Yhorm."
+      ],
+      "melee_build": [
+        "It is possible to defeat Yhorm without the Storm Ruler, but it is a long and grueling battle of endurance. Focus all attacks on his head and right arm, which are his weak points.",
+        "Consistently hitting these weak points will eventually stagger him, allowing for a visceral attack on his head for a burst of damage."
+      ],
+      "ranged_build": [
+        "Using sorceries or miracles is generally considered the least viable strategy due to his massive health and high resistances. A conventional ranged fight would take an exceptionally long time."
+      ],
+      "coop": [
+        "If the player has followed Siegward of Catarina's questline to its conclusion, a special cutscene will play upon entering the fog gate, and Siegward will join the fight, already wielding his own Storm Ruler.",
+        "With two combatants using the Storm Ruler, the fight becomes significantly easier and can be concluded in under a minute.",
+        "This cooperative fight serves as the emotional climax to Siegward's questline, as he fulfills his promise to his old friend."
+      ]
+    },
+    "theories": [
+      "Yhorm's giant lineage is a subject of debate. His humanoid face suggests he is a descendant of the race of giants from the original Dark Souls (like Hawkeye Gough), rather than the faceless giants from Dark Souls 2.",
+      "Yhorm's immunity to fire is a key piece of lore, suggesting the Profaned Flame that destroyed his kingdom was not ordinary fire but something alien to which he, as a non-human, was immune, making him a victim of the tragedy rather than its sole cause."
+    ],
+    "notes": [
+      "The entire Yhorm encounter is a direct homage to the Storm King boss fight from Demon's Souls, which features an identical 'gimmick' with a weapon called Stormruler.",
+      "The power of the Storm Ruler is a specific, lore-driven weakness unique to Yhorm; it deals negligible damage against other giants in the game.",
+      "The fight is designed to teach players to think beyond conventional combat by forcing them to observe the environment and experiment with unique items to find a solution."
+    ]
+  },
+  {
+    "name": "Dragonslayer Armour",
+    "location": "Lothric Castle",
+    "type": "solo_boss",
+    "is_optional": false,
+    "is_DLC": false,
+    "lore": {
+      "title": "The Sentinel of the Grand Archives",
+      "description": "The Dragonslayer Armour is an empty, animated suit of armor that lost its master long ago[cite: 768]. It is puppeteered by the enigmatic Pilgrim Butterflies, entities linked to the Pilgrims of Londor and the Abyss [cite: 651, 658, 670-671, 772, 774-776]. This creates a paradox where a holy relic from the age of dragon hunts is controlled by a power of the Dark, explaining both its lightning attacks and its Abyssal nature [cite: 658, 673-674].",
+      "connections": [
+        "It is controlled by the Pilgrim Butterflies, who are believed to be the final form of the Pilgrims of Londor [cite: 774-776].",
+        "The Armour's original master was a contemporary of the Nameless King and Dragonslayer Ornstein from the age of gods [cite: 783-784].",
+        "The leading theory identifies the original master as Havel the Rock, based on the unique greatshield-focused fighting style and other lore connections [cite: 789-793].",
+        "After its defeat, the Armour reappears in The Ringed City, now animated purely by the memory of the hunt[cite: 822, 826, 828]."
+      ]
+    },
+    "enemies": {
+      "Dragonslayer Armour": {
+        "hp": {
+          "ng": 4581,
+          "ng_plus": 5456
+        },
+        "description": "An aggressive, heavily armored knight wielding a greataxe and greatshield. The fight escalates into a two-phase encounter where the Armour is supported by ranged bombardments from the Pilgrim Butterflies [cite: 653-655]."
+      }
+    },
+    "phase_logic": [
+      {
+        "trigger": "Start of fight (100% to ~70% HP)",
+        "effect": "Phase 1: A one-on-one duel against the Armour. Its attacks can destroy the railings on the bridge, creating an environmental hazard [cite: 704-706, 708-709]."
+      },
+      {
+        "trigger": "Health reduced to approximately 70%",
+        "effect": "Phase 2 begins. The Armour becomes more aggressive, and the two Pilgrim Butterflies in the background become active, bombarding the arena with powerful projectiles [cite: 711, 715, 717-719]."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Leaping Slam",
+        "type": "Melee",
+        "description": "The Armour leaps into the air and brings its greataxe down in a devastating vertical slam.",
+        "damage_type": [
+          "Physical (Strike)"
+        ],
+        "player_cue": "The Armour jumps into the air.",
+        "recommended_response": "Dodge forward and to the side as it begins its descent to end up behind it for a punish.",
+        "notes": "A heavily telegraphed and highly punishable attack."
+      },
+      {
+        "name": "Butterfly: Laser (Phase 2)",
+        "type": "Ranged",
+        "description": "Following an audio cue, one of the Pilgrim Butterflies fires a massive energy beam that sweeps across a large portion of the arena.",
+        "damage_type": [
+          "Fire/Dark"
+        ],
+        "player_cue": "A distinct, high-pitched screech from one of the butterflies[cite: 719].",
+        "recommended_response": "As soon as the audio cue is heard, sprint horizontally away from the beam's starting point to outrun the sweep.",
+        "notes": "The most dangerous of the environmental attacks."
+      }
+    ],
+    "resistances": {
+      "physical": {
+        "notes": "Weakest to Strike damage (25% absorption) and highly resistant to Slash and Thrust damage (35% absorption)[cite: 693]."
+      },
+      "elemental": {
+        "lightning_and_dark": "Extremely high resistance to Lightning (72%) and Dark (68%)[cite: 693].",
+        "magic_and_fire": "Moderately resistant to Magic (24%) and Fire (20%)[cite: 693]."
+      },
+      "auxiliary": {
+        "notes": "Immune to Bleed and Poison/Toxic, but susceptible to Frost, which is a key vulnerability[cite: 693, 699]."
+      },
+      "special": {
+        "notes": "Classified as an Abyssal entity, it takes 20% bonus damage from the Wolf Knight's Greatsword and the Farron Greatsword [cite: 666-667]."
+      }
+    },
+    "rewards": {
+      "souls": {
+        "NG": 64000,
+        "NG+": 105600,
+        "NG+2": 128000
+      },
+      "items": [
+        {
+          "condition": "Defeat the boss",
+          "items": [
+            "Soul of Dragonslayer Armour"
+          ]
+        }
+      ]
+    },
+    "strategy": {
+      "general": [
+        "Fight near the center of the bridge and use the large fountain as cover from the Pilgrim Butterfly projectiles[cite: 730].",
+        "Dodging is paramount; blocking with a shield is ill-advised due to the immense stamina drain and elemental damage in Phase 2 [cite: 732-734].",
+        "Wait for the Armour to complete a full combo, then counter with one or two strikes before disengaging [cite: 736-737]."
+      ],
+      "melee_build": [
+        "Weapons that deal Strike damage (maces, hammers) or inflict Frost (Vordt's Great Hammer) are highly recommended to exploit its weaknesses[cite: 740, 742].",
+        "The Farron Greatsword and Wolf Knight's Greatsword are also excellent choices due to their anti-Abyssal damage bonus[cite: 743].",
+        "Circle towards its left side (without the shield) as this can cause some attacks to miss [cite: 744-745]."
+      ],
+      "ranged_build": [
+        "Maintain a medium distance to bait its heavily telegraphed lunging attacks, which provide large windows to cast spells [cite: 748-749].",
+        "Frost-based sorceries like Snap Freeze are exceptionally effective[cite: 752]."
+      ],
+      "coop": [
+        "Up to two NPCs, Sirris of the Sunless Realms and Eygon of Carim, can be summoned for this fight [cite: 755-756].",
+        "Eygon of Carim is considered one of the most powerful and effective NPC summons in the game, able to both absorb and deal significant damage [cite: 760-761]."
+      ]
+    },
+    "theories": [
+      "The leading theory is that the Armour's original master was Havel the Rock, due to the unique greatshield-focused combat style and other lore evidence [cite: 789-793].",
+      "The Pilgrim Butterflies are protecting the path to the Grand Archives to prevent the Ashen One from reaching the Twin Princes, whose goal of letting the Fire fade aligns with the goals of Londor [cite: 777-779]."
+    ],
+    "notes": [
+      "A second, non-respawning version of the Armour appears as a miniboss in The Ringed City DLC, which awards the Iron Dragonslayer armor set upon defeat [cite: 681-682, 684].",
+      "While some of its attacks can be parried, it does not open the Armour up for a critical riposte, only a brief window for normal damage[cite: 832]."
+    ]
+  },
+  {
+    "name": "Twin Princes",
+    "location": "Lothric Castle",
+    "type": "duo_boss",
+    "is_optional": false,
+    "is_DLC": false,
+    "lore": {
+      "title": "The Last Hope of a Fading Lineage",
+      "description": "The Twin Princes, Lorian and Lothric, were the intended heirs to link the First Flame. Prince Lothric was born frail but destined for the throne, while his elder brother Lorian was a mighty knight. The royal family's obsession with creating a worthy heir led to a failed soul-merging ritual that inextricably bound the brothers' souls together, crippling the once-mighty Lorian but sharing his strength with Lothric. Mentored by a scholar who doubted the linking of the fire, Lothric rejected his destiny. Supported by his loyal brother, the two chose to retreat to their chambers and watch the flame fade together, an act of profound heresy.",
+      "connections": [
+        "They are the final required Lord of Cinder that the player must defeat.",
+        "The prevailing theory is that their mother was Gwynevere, Princess of Sunlight from Dark Souls 1, making them the direct grandchildren of Lord Gwyn.",
+        "Before embracing his brother's curse, Lorian single-handedly slayed the Demon Prince, an act that eternally scorched his greatsword with flame.",
+        "Their shared curse is theorized to be the result of a failed soul-merging ritual, a desperate act by the royal family to create a perfect heir."
+      ]
+    },
+    "enemies": {
+      "Lorian, Elder Prince": {
+        "hp": {
+          "ng": 4294,
+          "ng_plus": 4328
+        },
+        "description": "The elder prince, a mighty knight who was crippled by the curse that binds him to his brother. He drags himself across the floor, wielding his flaming greatsword with surprising speed and power. His signature ability is to teleport around the arena, making him a disorienting and unpredictable opponent."
+      },
+      "Lothric, Younger Prince": {
+        "hp": {
+          "ng": "Hidden",
+          "ng_plus": "Hidden"
+        },
+        "description": "The frail younger prince who was destined to link the Fire. In the second phase, he rides on his brother's back, providing magical support with potent homing soulmasses and powerful holy soul spears. He is also capable of reviving his fallen brother."
+      }
+    },
+    "phase_logic": [
+      {
+        "trigger": "Phase One: The Unyielding Sword",
+        "effect": "The battle begins as a one-on-one duel against the elder prince, Lorian. This phase is defined by his teleportation, which he uses to reposition for devastating surprise attacks. The phase ends when Lorian's health bar is fully depleted."
+      },
+      {
+        "trigger": "Phase Two: A Shared Soul",
+        "effect": "Upon Lorian's defeat, Lothric revives him and mounts his back. The fight becomes a two-on-one encounter where Lothric provides magical support. The battle is now won only when Lothric is slain. If Lorian is defeated again, Lothric will attempt to revive him indefinitely."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Sacred Light Shockwave",
+        "type": "Ranged",
+        "description": "Lorian teleports to the far end of the arena, raises his sword to imbue it with holy light, and slams it down, unleashing a linear wave of fire across the floor.",
+        "damage_type": [
+          "Fire",
+          "Magic"
+        ],
+        "recommended_response": "The long charge-up provides time to close the distance. Dodge the wave as it approaches to gain access to a lengthy recovery window for multiple attacks.",
+        "notes": "This is a guaranteed and crucial opportunity for dealing damage."
+      },
+      {
+        "name": "Overhead Slam",
+        "type": "Melee",
+        "description": "A slow but powerful vertical slam with his greatsword. The attack has deceptive tracking, adjusting its trajectory mid-animation.",
+        "damage_type": [
+          "Physical",
+          "Fire"
+        ],
+        "recommended_response": "Patience is required to avoid rolling too early. This attack creates one of the largest openings in the phase if successfully dodged.",
+        "notes": ""
+      },
+      {
+        "name": "Holy Soul Spear",
+        "type": "Magic",
+        "description": "From his perch on Lorian's back, Lothric conjures and fires a single, large, and extremely fast-moving spear of holy light.",
+        "damage_type": [
+          "Magic"
+        ],
+        "recommended_response": "Dodge to the side. Be prepared for this as a follow-up to Lorian's other attacks.",
+        "notes": "This is Lothric's most dangerous ranged attack and is often used to punish healing."
+      },
+      {
+        "name": "Revival (Wrath of the Gods)",
+        "type": "Heal/AoE",
+        "description": "When Lorian is defeated in Phase 2, Lothric dismounts and channels a revival spell, culminating in a large AoE blast that restores Lorian to half health.",
+        "damage_type": [
+          "Magic"
+        ],
+        "recommended_response": "Immediately rush the vulnerable Lothric and attack him relentlessly, but be prepared to dodge away just before the spell completes to avoid the blast.",
+        "notes": "This is the single greatest opportunity for damage in the entire fight."
+      }
+    ],
+    "resistances": {
+      "Lorian": "Resistant to Physical, Fire, and Dark damage. Very weak to Lightning and weak to Magic. Susceptible to Frostbite and Bleed.",
+      "Lothric": "Weak to Physical damage. Resistant to Magic and Dark. Susceptible to Frostbite and Bleed.",
+      "Both": "Immune to Poison and Toxic."
+    },
+    "rewards": {
+      "souls": {
+        "NG": 85000,
+        "NG+": 170000,
+        "NG+2": 187000
+      },
+      "items": [
+        {
+          "condition": "Guaranteed drop upon defeat.",
+          "items": [
+            "Cinders of a Lord",
+            "Soul of the Twin Princes"
+          ]
+        },
+        {
+          "condition": "The Soul of the Twin Princes can be given to Ludleth of Courland for Soul Transposition.",
+          "items": [
+            "Lorian's Greatsword",
+            "Lothric's Holy Sword"
+          ]
+        },
+        {
+          "condition": "In a New Game+ cycle, both transposed swords can be combined with the Soul of the Twin Princes to forge a unique weapon.",
+          "items": [
+            "Twin Princes' Greatsword"
+          ]
+        }
+      ]
+    },
+    "strategy": {
+      "general": [
+        "Patience is key; this is a battle of rhythm. Do not panic-roll when Lorian teleports; wait for the audio-visual cue of his reappearance before dodging.",
+        "Maintain close proximity and consistently circle to Lorian's right side (the player's left) to cause many of his swings to miss.",
+        "In Phase 2, the primary objective is to get behind the duo to target Lothric directly."
+      ],
+      "melee_build": [
+        "Exploit Lorian's profound weakness to Lightning by using a Lightning-infused weapon or Gold Pine Resin.",
+        "Heavy weapons are ideal for Phase 2, as their wide arcs can often damage both Lorian and Lothric simultaneously.",
+        "A high-stability shield with strong Fire resistance (like the Black Knight Shield) can block many of Lorian's attacks, creating safer counter-attack opportunities."
+      ],
+      "ranged_build": [
+        "Sorcerers can capitalize on Lorian's weakness to Magic damage with spells like Crystal Soul Spear.",
+        "Faith builds are exceptionally powerful due to Lorian's Lightning weakness; miracles like Sunlight Spear are devastating.",
+        "Pyromancers face a challenge due to Lorian's high Fire resistance and should rely on physical or Dark pyromancies."
+      ],
+      "coop": [
+        "Two NPC phantoms can be summoned: Sirris of the Sunless Realms and Orbeck of Vinheim (quest progression required).",
+        "Summons are useful for drawing the boss's aggression, but are notoriously fragile and may die early, leaving the player to face a buffed-health boss alone.",
+        "A well-documented exploit exists that can cause the princes to remain non-aggressive in Phase 2 if the phase transition is triggered in a specific spot."
+      ]
+    },
+    "theories": [
+      "Lorian's attacks can be parried, but this does not grant a riposte, instead only creating a small window for free damage.",
+      "Cut content reveals the Soul of the Twin Princes was originally intended to transpose into 'Lothric's Scythe,' suggesting his combat role may have been different in early development.",
+      "There is no mechanical limit to the number of times Lothric can revive Lorian; the cycle will continue indefinitely until Lothric himself is defeated."
+    ],
+    "notes": [
+      "Lorian's attacks can be parried, but this does not grant a riposte, instead only creating a small window for free damage.",
+      "Cut content reveals the Soul of the Twin Princes was originally intended to transpose into 'Lothric's Scythe,' suggesting his combat role may have been different in early development.",
+      "There is no mechanical limit to the number of times Lothric can revive Lorian; the cycle will continue indefinitely until Lothric's own health pool is depleted."
+    ]
+  },
+  {
+    "name": "Oceiros, the Consumed King",
+    "location": "Consumed King's Garden",
+    "type": "solo_boss",
+    "is_optional": true,
+    "is_DLC": false,
+    "lore": {
+      "title": "The Heresy of a King",
+      "description": "Oceiros was once the King of Lothric, a kingdom obsessed with producing a worthy heir to link the First Flame. When his youngest son, Lothric, was born a frail invalid, Oceiros's desperation drove him to study the forbidden research of Seath the Scaleless. This obsession with dragons and moonlight consumed him, transforming him into a twisted, pale hybrid creature. The fight is defined by his mournful dialogue for his youngest child, Ocelotte, an infant who is either invisible, long dead, or a complete fabrication of the king's shattered mind.",
+      "connections": [
+        "He was the King of Lothric and father to the Twin Princes, Lorian and Lothric.",
+        "A compelling body of evidence suggests his wife, the Queen of Lothric, was Gwynevere, Princess of Sunlight from Dark Souls 1, which would make the princes direct descendants of Gwyn.",
+        "He became obsessed with the work of Seath the Scaleless, a path that led to his madness and physical transformation, mirroring the fate of Big Hat Logan from a previous age.",
+        "His soul can be transposed into the Moonlight Greatsword or White Dragon Breath, items directly associated with Seath and his legacy."
+      ]
+    },
+    "enemies": {
+      "Oceiros, the Consumed King": {
+        "hp": {
+          "ng": 8087,
+          "ng_plus": 9632
+        },
+        "description": "A twisted, pale, dragon-like creature who was once the king of Lothric. He is blind, his eye sockets empty and weeping. The fight begins with him on two legs, wielding a catalyst and cradling an invisible child, but in the second phase, he drops to all fours and fights with the feral rage of a beast."
+      }
+    },
+    "phase_logic": [
+      {
+        "trigger": "Phase 1 (The Scholar King)",
+        "effect": "Oceiros fights on two legs, using his catalyst as a weapon and casting some sorceries. His movements are somewhat ponderous as he protects his 'child,' Ocelotte. Faint cries of a baby can be heard during this phase."
+      },
+      {
+        "trigger": "Phase 2 (The Feral Beast)",
+        "effect": "Triggered at ~70% health. Oceiros screams for Ocelotte and slams the ground, seemingly crushing the invisible child. This apparent act of filicide shatters his sanity, and he drops to all fours, fighting with a frenzied, erratic, and far more dangerous bestial moveset."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Charge",
+        "type": "Melee",
+        "description": "In Phase 2, Oceiros lowers his head and charges across the entire arena with little warning.",
+        "damage_type": [
+          "Physical"
+        ],
+        "recommended_response": "This is his most dangerous move. Roll sideways at the last moment. A high-stability shield can block it but will consume massive stamina.",
+        "notes": "Staying close to his hind legs discourages him from using this attack."
+      },
+      {
+        "name": "Spinning Breath",
+        "type": "Melee/AoE",
+        "description": "In Phase 2, Oceiros tucks his head and performs a rapid 720-degree spin, emitting a cloud of crystal breath in a wide AoE.",
+        "damage_type": [
+          "Physical (Spin)",
+          "Magic/Curse (Breath)"
+        ],
+        "recommended_response": "The most difficult attack to avoid. Requires a perfectly timed roll if you are underneath him; otherwise, sprint away as soon as you see the tell (tucking his head).",
+        "notes": "This attack inflicts heavy Curse buildup."
+      },
+      {
+        "name": "Crystal Dragon Breath",
+        "type": "Ranged AoE",
+        "description": "In Phase 2, Oceiros stands still and breathes a cone of crystal shards directly in front of him.",
+        "damage_type": [
+          "Magic",
+          "Curse"
+        ],
+        "recommended_response": "If you are to his side or rear, this provides a huge opening for many free hits. Do not stand in front of him.",
+        "notes": ""
+      }
+    ],
+    "resistances": {
+      "physical": "Resistant, but weakest to Strike and Thrust damage.",
+      "elemental": "Weak to Lightning. Highly resistant to Magic and Dark.",
+      "auxiliary": "Weak to Frostbite. Resistant to Bleed. Immune to Poison and Toxic."
+    },
+    "rewards": {
+      "souls": {
+        "NG": 58000,
+        "NG+": 116000,
+        "NG+2": 127600
+      },
+      "items": [
+        {
+          "condition": "Guaranteed drop upon defeat.",
+          "items": [
+            "Soul of Consumed Oceiros"
+          ]
+        },
+        {
+          "condition": "The Soul of Consumed Oceiros can be given to Ludleth of Courland for Soul Transposition.",
+          "items": [
+            "Moonlight Greatsword",
+            "White Dragon Breath"
+          ]
+        }
+      ]
+    },
+    "strategy": {
+      "general": [
+        "The most effective principle is to stay positioned directly underneath Oceiros's torso, between his hind legs. This neutralizes the majority of his most dangerous attacks, especially his charge.",
+        "Equip gear with high Curse resistance, such as the Cursebite Ring, to mitigate the threat from his breath attacks.",
+        "A 100% physical block shield is highly effective for managing his attacks in Phase 1."
+      ],
+      "melee_build": [
+        "Exploit his significant weakness to Lightning by applying Gold Pine Resin to a fast weapon.",
+        "By consistently striking his head, it is possible to break his poise and open him up for a visceral attack.",
+        "A dedicated Frostbite strategy is highly effective: inflict the status with a spell like Snap Freeze, then immediately reset the cooldown with any source of Fire damage for repeated bursts of damage."
+      ],
+      "ranged_build": [
+        "Sorcerers face a major challenge due to his 50% Magic absorption.",
+        "An exploit or 'cheese' strategy exists where the player can lure Oceiros to the large cluster of roots in the arena, causing him to get stuck and allowing for safe attacks from a distance."
+      ],
+      "coop": [
+        "The NPC Hawkwood the Deserter can be summoned for this fight if his questline has been progressed.",
+        "His summon sign appears on the central platform just before the two Cathedral Knights that guard the boss fog gate.",
+        "Hawkwood is a durable tank who can effectively draw Oceiros's aggression, creating valuable openings for the player."
+      ]
+    },
+    "theories": [
+      "The central enigma of the fight is whether Ocelotte is an invisible-but-present child or a complete delusion of Oceiros's shattered mind.",
+      "Unused game files reveal that Oceiros was originally intended to hold a visible baby model, which he would violently smash into the ground to trigger Phase 2. This was removed, transforming the horror from explicit filicide to ambiguous psychological tragedy."
+    ],
+    "notes": [
+      "Oceiros is an optional boss, but his defeat is mandatory for accessing two secret areas: the Untended Graves (required for 'The End of Fire' ending) and Archdragon Peak.",
+      "His wings bear a striking resemblance to the wings depicted on the primordial serpent statues in Lothric Castle, suggesting a deeper connection.",
+      "He is one of the very few enemies in Dark Souls 3 capable of inflicting the Curse status effect."
+    ]
+  },
+  {
+    "name": "Champion Gundyr",
+    "location": "Untended Graves",
+    "type": "solo_boss",
+    "is_optional": true,
+    "is_DLC": false,
+    "lore": {
+      "title": "The Belated Champion",
+      "description": "Champion Gundyr is the prime, uncorrupted version of the tutorial boss, Iudex Gundyr. His story is one of tragic failure; he was a chosen champion tasked with linking the First Flame, but he arrived at his destination too late, finding 'a shrine without fire, and a bell that would not toll.' Following his defeat by an 'unknown warrior,' his purpose was transformed. He became the sheath for the Coiled Sword, his personal failure repurposed into an eternal duty to judge all future Ashen Ones. Item descriptions suggest he was fated for this role, possibly even imprisoned to ensure he arrived late.",
+      "connections": [
+        "He is the past, prime version of Iudex Gundyr, the game's tutorial boss.",
+        "The most prevalent theory posits a time loop where the player character is the 'unknown warrior' who defeats Champion Gundyr in the Untended Graves (a version of the past), which directly causes him to become the Iudex Gundyr the player meets at the start of their journey.",
+        "His soul can be transposed into the Prisoner's Chain, a ring that implies he was once a captive, which may explain why he was 'belated' in his quest."
+      ]
+    },
+    "enemies": {
+      "Champion Gundyr": {
+        "hp": {
+          "ng": 4956,
+          "ng_plus": 6265
+        },
+        "description": "A hyper-aggressive humanoid warrior who represents a pure skill-based challenge. Unlike his Iudex counterpart, he does not transform into a monster. Instead, his second phase is an awakening of his true martial prowess, where he becomes relentlessly aggressive, chaining his attacks into long, unpredictable, and punishing combos."
+      }
+    },
+    "phase_logic": [
+      {
+        "trigger": "Phase 1 (100% - ~50% HP)",
+        "effect": "Gundyr fights as a powerful but deliberate warrior, using his halberd with a combination of sweeps, chops, and slams. The majority of his attacks in this phase are telegraphed and can be parried."
+      },
+      {
+        "trigger": "Phase 2 (Below ~50% HP)",
+        "effect": "Triggered when his eyes begin to glow red. Gundyr becomes relentlessly aggressive, chaining his standard attacks into long, unpredictable combos and incorporating powerful new unarmed attacks like a shoulder charge and a spinning kick. His combat AI becomes significantly more reactive and unforgiving."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Champion's Charge",
+        "type": "Melee",
+        "description": "Gundyr lowers his halberd and sprints across the arena. If he connects, he carries the player on the weapon's shaft before ending with a final, devastating slash.",
+        "damage_type": [
+          "Physical"
+        ],
+        "recommended_response": "The safest counter is to dodge sideways at the very last moment before impact.",
+        "notes": "This is his most lethal single move and can be a one-hit kill. The final sweeping slash can be parried, though the timing is extremely difficult."
+      },
+      {
+        "name": "Shoulder Charge",
+        "type": "Melee",
+        "description": "Gundyr tucks his shoulder and lunges forward with incredible speed, tackling the player and knocking them down.",
+        "damage_type": [
+          "Physical"
+        ],
+        "recommended_response": "One of his most dangerous attacks due to its speed. Dodging requires an immediate, reflexive roll to the side.",
+        "notes": "In Phase 2, this is frequently used to initiate or extend combos."
+      },
+      {
+        "name": "Spin Kick",
+        "type": "Melee",
+        "description": "If the player is too close or attempts to attack from behind, Gundyr will quickly pivot and deliver a powerful spinning kick that causes knockdown.",
+        "damage_type": [
+          "Physical"
+        ],
+        "recommended_response": "Do not get greedy with attacks, especially from his rear. After landing one or two hits, be prepared to immediately dodge this counter.",
+        "notes": "This is his primary defensive tool against overly aggressive players."
+      }
+    ],
+    "resistances": {
+      "physical": "Resistant, especially to Slash damage. Less resistant to Strike damage.",
+      "elemental": "Weak to Lightning (-12% absorption). Moderately resistant to Fire and Magic.",
+      "auxiliary": "Susceptible to Bleed, Frost, Poison, and Toxic."
+    },
+    "rewards": {
+      "souls": {
+        "NG": 60000,
+        "NG+": 120000,
+        "NG+2": 132000
+      },
+      "items": [
+        {
+          "condition": "Guaranteed drop upon defeat.",
+          "items": [
+            "Soul of Champion Gundyr"
+          ]
+        },
+        {
+          "condition": "The Soul of Champion Gundyr can be given to Ludleth of Courland for Soul Transposition.",
+          "items": [
+            "Gundyr's Halberd",
+            "Prisoner's Chain"
+          ]
+        },
+        {
+          "condition": "Becomes available for purchase from the Shrine Handmaid after the boss is defeated.",
+          "items": [
+            "Gundyr's Set"
+          ]
+        }
+      ]
+    },
+    "strategy": {
+      "general": [
+        "The fight is a pure duel that rewards discipline and execution, demanding meticulous stamina management.",
+        "Attempting to heal is exceptionally dangerous and should only be done after successfully evading a major attack with a long recovery animation.",
+        "Parrying is his most significant vulnerability and the most effective way to control the fight."
+      ],
+      "melee_build": [
+        "Use a small shield (like the Target Shield or Caestus) for the most generous parry window. The most reliable attacks to parry are the initial, slower swings that begin his combos.",
+        "For a dodge-focused strategy, roll through his attacks to position yourself behind him, land one or two quick hits, and then immediately prepare to dodge his retaliatory Spin Kick.",
+        "Exploit his Lightning weakness by applying Gold Pine Resin to your weapon."
+      ],
+      "ranged_build": [
+        "This playstyle is exceptionally challenging due to Gundyr's relentless forward pressure and gap-closing abilities.",
+        "Spells with short casting animations are essential. Maintain a medium distance to bait his more telegraphed halberd swings rather than his fast charges.",
+        "A highly advanced strategy for hybrid builds is to parry Gundyr, cast a quick, high-damage spell, and then execute the riposte."
+      ],
+      "coop": [
+        "The Sword Master NPC can be summoned for this fight if he has been defeated outside Firelink Shrine.",
+        "His summon sign appears just before the boss fog gate.",
+        "He serves as an effective distraction, drawing Gundyr's aggression and creating crucial openings for the player to attack safely. His Chaos Blade also inflicts Bleed buildup."
+      ]
+    },
+    "theories": [
+      "A speculative theory connects Gundyr to the royal family of Lothric, suggesting he may be Ocelotte, the lost child of King Oceiros, which would explain his royal armor and imprisonment.",
+      "The Untended Graves area is best understood as a pocket reality or a coexisting timeline where the Age of Fire has already ended, which is why Gundyr is found there in his prime."
+    ],
+    "notes": [
+      "Defeating Champion Gundyr is required to obtain the Eyes of a Fire Keeper, a key item for achieving the 'End of Fire' ending.",
+      "He is widely lauded by the community as an exemplar of fair but demanding boss design, a pure duel devoid of gimmicks, in the same vein as Knight Artorias.",
+      "His soul can be transposed into the Prisoner's Chain, one of the most sought-after rings for optimized builds, which provides +5 to Vigor, Endurance, and Vitality at the cost of reduced damage absorption."
+    ]
+  },
+  {
+    "name": "Ancient Wyvern",
+    "location": "Archdragon Peak",
+    "type": "solo_boss",
+    "is_optional": true,
+    "is_DLC": false,
+    "lore": {
+      "title": "Guardian of the Path of the Dragon",
+      "description": "The Ancient Wyvern is a gatekeeper to Archdragon Peak, a sacred place for dragon worshippers. The encounter is designed as a ritualistic test for aspirants on the Path of the Dragon. The intended method of victory—a plunging attack—symbolizes ascending to a higher path and requires observation over brute force, reflecting the 'smallness of human existence' when facing dragons [cite: 414-417].",
+      "connections": [
+        "It is a lesser descendant of the true Ancient Dragons, a two-legged draconic creature guarding the sanctuary of The Nameless King [cite: 399-401, 403-404].",
+        "Its defeat is a rite of passage, rewarding the player not with a Boss Soul, but with the Dragon Head Stone, the key to beginning draconic transformation [cite: 410, 418-420].",
+        "The Serpent-Men who also guard the peak are described as 'imperfect' dragon-kin, those who failed in their own transformation [cite: 405-407]."
+      ]
+    },
+    "enemies": {
+      "Ancient Wyvern": {
+        "hp": {
+          "ng": 7873,
+          "ng_plus": 7881
+        },
+        "description": "A colossal wyvern that primarily functions as an environmental puzzle. It is designed to be defeated with a single, specific plunging attack rather than through conventional direct combat. Its statistics are calibrated to heavily discourage a direct assault [cite: 308-309, 314-315]."
+      }
+    },
+    "phase_logic": [
+      {
+        "trigger": "Entering the boss arena",
+        "effect": "The encounter begins. The intended path is to ignore the Wyvern and run up a gauntlet of ruins to the left, fighting through numerous Serpent-Men while the Wyvern acts as an environmental hazard [cite: 344-347, 350]."
+      },
+      {
+        "trigger": "Reaching the stone ledge overlooking the Wyvern's head",
+        "effect": "The player must wait for the Wyvern to finish an attack, then perform a plunging attack from the ledge onto its head. This move, regardless of weapon, will instantly kill the Wyvern [cite: 361-365]."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Fire Breath (Cone)",
+        "type": "Ranged",
+        "description": "Breathes a massive, sustained cone of fire directly forward, covering a wide area.",
+        "damage_type": [
+          "Fire"
+        ],
+        "player_cue": "The Wyvern rears its head back to inhale.",
+        "recommended_response": "Sprint to the Wyvern's side or directly underneath it to avoid all damage and create an opening to attack its head.",
+        "notes": "Its primary attack, heavily telegraphed."
+      },
+      {
+        "name": "Foot Stomp",
+        "type": "Melee",
+        "description": "Lifts a leg and stomps down, creating a large area-of-effect shockwave.",
+        "damage_type": [
+          "Standard"
+        ],
+        "player_cue": "The Wyvern lifts its leg.",
+        "recommended_response": "Used against players directly underneath it. Blocking with a high-stability shield is more effective than dodging due to the large radius and obstructive camera.",
+        "notes": "Designed to punish players staying under its belly."
+      }
+    ],
+    "resistances": {
+      "physical": {
+        "notes": "Extremely high resistance to all physical damage (56-68% absorption), designed to discourage direct melee combat [cite: 332-333]."
+      },
+      "elemental": {
+        "fire": "Staggering 80% absorption, punishing logical assumptions.",
+        "lightning": "Critically weak, with only 5% absorption, a classic Souls trope[cite: 332, 334]."
+      },
+      "auxiliary": {
+        "frostbite": "Weak to Frostbite.",
+        "other": "Resistant to Poison, Toxic, and Bleed[cite: 332, 336]."
+      }
+    },
+    "rewards": {
+      "souls": {
+        "NG": 70000,
+        "NG+": 140000,
+        "NG+2": 154000
+      },
+      "items": [
+        {
+          "condition": "Defeat the Ancient Wyvern",
+          "items": [
+            "Dragon Head Stone"
+          ]
+        }
+      ]
+    },
+    "strategy": {
+      "general": [
+        "The intended strategy is to perform a plunging attack for an instant kill. Ignore the Wyvern, run up the path to the left, survive the gauntlet of Serpent-Men, and drop down on its head from the designated ledge [cite: 343-344, 350, 361-365].",
+        "The Serpent-Men, especially the Chain-Axe variant, are the true challenge of the encounter [cite: 348, 358-360]."
+      ],
+      "melee_build": [
+        "For a direct fight, use weapons buffed with Gold Pine Resin or infused with Lightning and focus exclusively on attacking the Wyvern's head after it attacks [cite: 372-375]."
+      ],
+      "ranged_build": [
+        "Faith builds can inflict massive damage with Lightning Spear miracles[cite: 378].",
+        "Sorcerers should use Pestilent Mist, which deals percentage-based damage and bypasses the Wyvern's high resistances [cite: 379-380]."
+      ],
+      "coop": [
+        "No NPC summons are available, but human phantoms can help clear the gauntlet of enemies or distract the Wyvern in a direct fight [cite: 389-392]."
+      ]
+    },
+    "theories": [
+      "The encounter serves as a mandatory tutorial for The Nameless King, forcing the player to learn that the head is the critical weak point of draconic enemies [cite: 435-439].",
+      "The boss is a deliberate subversion of player expectations, using the presentation of a traditional boss fight to punish a conventional combat mindset and reward environmental puzzle-solving [cite: 442-447]."
+    ],
+    "notes": [
+      "This boss is considered one of the most divisive in the game, criticized for being a frustrating gimmick but also praised as a unique and memorable set-piece [cite: 422-424, 428, 430].",
+      "The hitbox for the killing plunging attack is notoriously precise and unreliable, often causing players to miss and fall to their death [cite: 366-369].",
+      "An advanced speedrun strategy allows for a 'quick kill' by baiting a specific animation near the first staircase, bypassing the enemy gauntlet entirely [cite: 385-388]."
+    ]
+  },
+  {
+    "name": "Nameless King",
+    "location": "Archdragon Peak",
+    "type": "solo_boss",
+    "is_optional": true,
+    "is_DLC": false,
+    "lore": {
+      "title": "The Lost Heir",
+      "description": "The Nameless King is the firstborn son of Lord Gwyn, a powerful god of war who inherited the sunlight. As a celebrated dragonslaying deity, he fought alongside his father in the primordial war against the Ancient Dragons. However, in an act of ultimate treason, he later betrayed his kin and allied himself with the surviving dragons. As punishment, Gwyn stripped him of his deific status and ordered his name and all records of his existence to be expunged from history. Exiled, the Nameless King established a sanctuary for his new allies in Archdragon Peak, where he remained with his loyal stormdrake.",
+      "connections": [
+        "He is the firstborn son of Lord Gwyn, Lord of Cinder, and brother to Gwynevere and Gwyndolin.",
+        "Evidence in Dark Souls 3 suggests that Dragonslayer Ornstein, one of Gwyn's Four Knights, eventually left his post in Anor Londo to seek out his long-lost master, the Nameless King. Ornstein's armor is found in the boss arena after the fight.",
+        "A prominent fan theory connects him to Faraam, the god of war revered in Dark Souls 2, suggesting 'Faraam' is the name his legend took on in another land after his own was erased from history."
+      ]
+    },
+    "enemies": {
+      "King of the Storm": {
+        "hp": {
+          "ng": 4577,
+          "ng_plus": 4582
+        },
+        "description": "The Nameless King's mount, a massive stormdrake. The first phase of the fight is a battle against both the drake and its rider. The primary challenge is managing the erratic camera while focusing damage on the drake's head, which is its primary weak point."
+      },
+      "The Nameless King": {
+        "hp": {
+          "ng": 7100,
+          "ng_plus": 7108
+        },
+        "description": "After his mount is slain, the Nameless King absorbs its soul and fights the player one-on-one. This phase is an intense, high-speed duel infamous for the King's deliberately delayed attack animations, which are designed to punish players who dodge too early."
+      }
+    },
+    "phase_logic": [
+      {
+        "trigger": "Phase 1: King of the Storm",
+        "effect": "The player first battles the Nameless King's stormdrake, with the King himself attacking from its back. The objective is to deplete the drake's health bar. Dealing enough damage to the drake's head will stagger it, opening it up for a visceral attack."
+      },
+      {
+        "trigger": "Phase 2: The Nameless King",
+        "effect": "Upon the drake's defeat, the Nameless King kills his mount and absorbs its soul. He then faces the player on foot with a full, separate health bar. The fight becomes an intense one-on-one duel against a fast, aggressive opponent with deceptively timed attacks."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Fire Breath (Sweep) - Phase 1",
+        "type": "Ranged",
+        "description": "The stormdrake rears its head back and unleashes a wide, sweeping torrent of fire from left to right, often twice in succession.",
+        "damage_type": [
+          "Fire"
+        ],
+        "recommended_response": "Sprint directly towards the drake to get underneath its neck and behind the stream of fire. This opens up a significant window to attack its head.",
+        "notes": "Difficult to dodge with conventional rolls due to its immense width."
+      },
+      {
+        "name": "Delayed Thrust (Dash) - Phase 2",
+        "type": "Melee",
+        "description": "The King rears his spear back, holds the position for a pronounced and unnerving pause, and then explodes forward in a lightning-fast dashing thrust.",
+        "damage_type": [
+          "Thrust"
+        ],
+        "recommended_response": "Dodging on the wind-up is a guaranteed failure; the player must wait for the forward dash to begin before rolling to the side.",
+        "notes": "One of his most iconic and effective roll-catching moves."
+      },
+      {
+        "name": "Aerial Assault - Phase 2",
+        "type": "Melee",
+        "description": "He leaps high into the air, briefly hovering, before diving down towards the player with a powerful, tracking thrust.",
+        "damage_type": [
+          "Thrust",
+          "Lightning"
+        ],
+        "recommended_response": "After dodging the dive, the King has a lengthy recovery animation, providing a safe window to land two or even three hits.",
+        "notes": "While intimidating, this is one of his most punishable attacks."
+      },
+      {
+        "name": "Falling Bolt (Lightning Stake) - Phase 2",
+        "type": "Ranged",
+        "description": "The King stands still and thrusts his spear towards the sky, calling down a massive, instantaneous bolt of lightning directly on the player's position after a short delay.",
+        "damage_type": [
+          "Lightning"
+        ],
+        "recommended_response": "A reliable cue is to wait for the spear to reach the highest point of its upward thrust and then immediately roll.",
+        "notes": "The timing for this dodge is precise."
+      }
+    ],
+    "resistances": {
+      "King of the Storm (Phase 1)": "Very weak to Lightning (-31% absorption). Resistant to Fire. Weak to Frost.",
+      "The Nameless King (Phase 2)": "Very resistant to Lightning (83% absorption). Weak to Dark (-8%) and neutral-to-weak against Fire. Resistant to Bleed, Frost, and immune to Poison/Toxic."
+    },
+    "rewards": {
+      "souls": {
+        "NG": 80000,
+        "NG+": 160000,
+        "NG+2": 176000
+      },
+      "items": [
+        {
+          "condition": "Guaranteed drop upon defeat.",
+          "items": [
+            "Soul of the Nameless King"
+          ]
+        },
+        {
+          "condition": "The Soul of the Nameless King can be given to Ludleth of Courland for Soul Transposition.",
+          "items": [
+            "Dragonslayer Swordspear",
+            "Storm Curved Sword",
+            "Lightning Storm"
+          ]
+        },
+        {
+          "condition": "Found in the boss arena after the storm dissipates.",
+          "items": [
+            "Titanite Slab",
+            "Dragonslayer Set"
+          ]
+        }
+      ]
+    },
+    "strategy": {
+      "general": [
+        "The fight is accessed by ringing the great bell at the Great Belfry bonfire in the optional area, Archdragon Peak.",
+        "Equip gear with high Lightning resistance, such as the Dragonslayer Greatshield or the Lothric Knight Shield, for Phase 2.",
+        "The fight's two phases have opposite elemental weaknesses: the stormdrake is weak to Lightning, while the King himself is resistant to it but weak to Dark and Fire."
+      ],
+      "melee_build": [
+        "In Phase 1, focus all damage on the drake's head. Use Gold Pine Resin to exploit its extreme Lightning weakness. Dealing enough damage will stagger it for a visceral attack.",
+        "In Phase 2, stay as close to the King as possible, as many of his thrusting attacks will miss. Use Human Pine Resin (Dark) or Carthus Flame Arc (Fire) for bonus damage."
+      ],
+      "ranged_build": [
+        "In Phase 1, Faith builds can inflict devastating damage with Lightning miracles aimed at the drake's head.",
+        "In Phase 2, the strategy must invert. Pyromancers (Great Chaos Fire Orb) and Dark magic users (Great Soul Dregs, Dorhys' Gnawing) become highly effective. Maintain significant distance and cast during his recovery animations."
+      ],
+      "coop": [
+        "Summoning is possible but increases the boss's health. The NPC Hawkwood the Deserter will not aid in this fight.",
+        "A common co-op strategy is for one player to draw aggro while the others focus on dealing damage. This is particularly effective in Phase 2 for creating safe healing windows."
+      ]
+    },
+    "theories": [
+      "A popular theory suggests that Dragonslayer Ornstein, after finding his master, transformed into the stormdrake he rides, the 'King of the Storm'. The Nameless King slaying his mount to absorb its power would then be a tragic parallel to Ornstein absorbing Smough's power in Dark Souls 1.",
+      "Another theory connects the Nameless King to Faraam, the god of war from Dark Souls 2, suggesting 'Faraam' is the name his legend took on in another land after his true name was erased from history."
+    ],
+    "notes": [
+      "This is an optional boss, widely considered one of the most difficult in the entire series.",
+      "The fight is a pure duel that rewards mastery of positioning and, most critically, learning the delayed timing of the King's attacks in Phase 2 to avoid 'panic-rolling'.",
+      "Defeating the Nameless King is required to find the final Titanite Slab and Ornstein's Dragonslayer Set in the arena after the fight."
+    ]
+  },
+  {
+    "name": "Soul of Cinder",
+    "location": "Kiln of the First Flame",
+    "type": "solo_boss",
+    "is_optional": false,
+    "is_DLC": false,
+    "lore": {
+      "title": "Guardian of the First Flame",
+      "description": "The Soul of Cinder is a composite being, a deific manifestation created by the First Flame as its ultimate guardian. It is an amalgamation of the souls of all the exalted lords who previously linked the Flame, beginning with Lord Gwyn. It possesses no will of its own; it is an empty husk animated by a single, ancient duty: to protect the First Flame and test any aspiring successor to determine if they possess the strength required to become the next fuel for the fading fire.",
+      "connections": [
+        "It is the final, mandatory boss of the Dark Souls 3 main narrative.",
+        "Its true nature is an amalgamation of all previous Lords of Cinder, most notably Lord Gwyn, the first to link the Flame.",
+        "The shifting movesets of its first phase are a meta-narrative, mirroring the primary player archetypes from across the Souls series (knight, sorcerer, pyromancer, cleric).",
+        "Its armor, the Firelink Set, is a twisted and burnt version of the iconic Elite Knight Set from Dark Souls 1, suggesting it embodies the legacy of the original player character, the Chosen Undead."
+      ]
+    },
+    "enemies": {
+      "Soul of Cinder": {
+        "hp": {
+          "ng": 10766,
+          "ng_plus": 10927
+        },
+        "description": "The final boss of Dark Souls 3, encountered in a desolate, ash-covered arena. The fight is a two-phase encounter that serves as a final examination of all skills the player has learned. The first phase is a war of attrition against a versatile foe that randomly switches between four distinct combat stances. The second phase is an intense duel against a relentlessly aggressive adversary."
+      }
+    },
+    "phase_logic": [
+      {
+        "trigger": "Phase One: The Shifting Soul",
+        "effect": "The Soul of Cinder randomly cycles through four different combat stances, each with a unique weapon and moveset: a Knight (straight sword), a Sorcerer (catalyst), a Pyromancer (curved sword), and a Cleric (spear). This phase tests the player's ability to adapt to unpredictable changes in combat style."
+      },
+      {
+        "trigger": "Phase Two: The Lord of Cinder Reborn",
+        "effect": "Upon depleting its first health bar, the Soul of Cinder resurrects with a full second health bar. In this phase, it channels the primordial power of Lord Gwyn, adopting a modified and more powerful version of Gwyn's aggressive, leaping moveset from Dark Souls 1. The musical score also transitions to a re-orchestrated version of Gwyn's iconic theme."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Soul Stream (Sorcerer Stance)",
+        "type": "Magic",
+        "description": "The boss charges and fires a massive, continuous beam of magic.",
+        "damage_type": [
+          "Magic"
+        ],
+        "recommended_response": "As soon as the charging animation begins, sprint or roll behind the boss. This provides the single largest window of opportunity in the entire fight to land numerous unopposed hits.",
+        "notes": ""
+      },
+      {
+        "name": "Power Within (Pyromancer Stance)",
+        "type": "Buff",
+        "description": "Casts a self-buff that significantly increases its damage output at the cost of a slow, continuous health drain.",
+        "damage_type": [],
+        "recommended_response": "The casting animation provides a brief, safe window for attack. A strategic choice is to retreat and allow the boss to damage itself.",
+        "notes": "Be wary of attacking while it is in a passive posture in this stance, as it can parry you for a devastating riposte."
+      },
+      {
+        "name": "The Lord's Combo (Phase 2)",
+        "type": "Melee Combo",
+        "description": "The boss holds its greatsword back and high for a long moment, then unleashes a devastating 5-hit combo of four wide swings followed by a plunging stab that creates a fire AoE.",
+        "damage_type": [
+          "Physical",
+          "Fire"
+        ],
+        "recommended_response": "This is its signature attack. The only reliable counter is to immediately create significant distance by rolling or running away as soon as the long wind-up is recognized.",
+        "notes": "Nearly a guaranteed kill if the first hit connects."
+      },
+      {
+        "name": "Lightning Rain (Phase 2)",
+        "type": "Miracle",
+        "description": "Hurls a lightning spear into the sky, summoning a cloud that rains down multiple tracking lightning spears over a wide area.",
+        "damage_type": [
+          "Lightning"
+        ],
+        "recommended_response": "The lengthy casting animation is a massive opportunity for damage. Rush the boss and attack relentlessly while it is casting, then disengage and begin rolling or running to evade the subsequent rain.",
+        "notes": ""
+      }
+    ],
+    "resistances": {
+      "physical": "Moderate resistance to all physical types.",
+      "elemental": "Weak to Lightning (5% absorption). Highly resistant to Fire (35%).",
+      "auxiliary": "Susceptible to Bleed and Frost, but has high resistance. Immune to Poison and Toxic."
+    },
+    "rewards": {
+      "souls": {
+        "NG": 100000,
+        "NG+": 200000,
+        "NG+2": 220000
+      },
+      "items": [
+        {
+          "condition": "Guaranteed drop upon defeat.",
+          "items": [
+            "Soul of the Lords"
+          ]
+        },
+        {
+          "condition": "The Soul of the Lords can be given to Ludleth of Courland for Soul Transposition.",
+          "items": [
+            "Sunlight Spear",
+            "Firelink Greatsword"
+          ]
+        },
+        {
+          "condition": "Becomes available for purchase from the Shrine Handmaid after the boss is defeated.",
+          "items": [
+            "Firelink Set"
+          ]
+        }
+      ]
+    },
+    "strategy": {
+      "general": [
+        "The fight is a final examination of all skills; success requires patience, aggression, and adaptability to its changing forms.",
+        "Exploit its significant weakness to Lightning by applying Gold Pine Resin or using Lightning-based spells.",
+        "Dark damage is also moderately effective. It is highly resistant to Fire.",
+        "Continuously circle-strafing to the boss's right (the player's left) will cause many of its projectiles and thrusts to miss."
+      ],
+      "melee_build": [
+        "A fast weapon is preferred to capitalize on the brief punishment windows. Dodge into attacks rather than away to maintain pressure.",
+        "In the Sorcerer stance, be extremely aggressive and close the distance to inflict massive damage during its long casting animations.",
+        "In the Pyromancer stance, be very cautious; only attack during recovery frames to avoid being parried. Using an unparryable weapon (like a two-handed Ultra Greatsword) negates this threat."
+      ],
+      "ranged_build": [
+        "Pyromancers face a significant challenge due to the boss's 35% Fire resistance and should rely on Dark pyromancies like Black Fire Orb.",
+        "The Sorcerer stance provides the best opportunity for casters to deal damage, especially during the long Soul Stream animation.",
+        "In Phase 2, the safest time to attack is during the long wind-up for the Lord's Combo or while it is casting Lightning Rain."
+      ],
+      "coop": [
+        "If the player is pursuing the 'Usurpation of Fire' ending, the summon signs for Yuria of Londor and the Londor Pale Shade will appear before the fog wall.",
+        "Summons are invaluable for drawing the boss's attention ('aggro'), creating windows for the host to heal or attack safely, but they also significantly increase the boss's health pool."
+      ]
+    },
+    "theories": [
+      "A compelling meta-lore theory posits that the Soul of Cinder is the literal embodiment of every player who linked the flame in previous games. Its shifting movesets represent the community's diverse builds, and its armor is the iconic Elite Knight Set, worn down by an eternity of duty.",
+      "Unused game content reveals that Pontiff Sulyvahn was originally intended to be the final boss. The decision to replace him with the Soul of Cinder elevated the game's ending from the conclusion of a single story to the thematic climax of the entire saga."
+    ],
+    "notes": [
+      "The fight is a direct homage to the final boss of Dark Souls 1. Phase Two uses a modified version of Lord Gwyn's moveset and is accompanied by a re-orchestrated version of his iconic, melancholic piano theme.",
+      "The Japanese name for the boss, 'Incarnation of Kings,' is a more direct description of its nature as a collective being.",
+      "The Soul of Cinder is the only boss in the game with two separate, full health bars for its two phases."
+    ]
+  },
+  {
+    "name": "Demon Prince",
+    "location": "The Dreg Heap",
+    "type": "duo_boss",
+    "is_optional": false,
+    "is_DLC": true,
+    "lore": {
+      "title": "The Final Spark of Chaos",
+      "description": "The Demon Prince represents the final, tragic chapter in the history of demonkind. The demons, born from the Chaos Flame, share a collective consciousness and the legacy of their prince, who was slain long ago by Prince Lorian. The title of 'Demon Prince' is a mantle of power that can be assumed by the last surviving members of the race in a desperate act of succession. The entity the Ashen One confronts is a new Prince, born from the combined essence of the last two demons in existence—the Demon in Pain and the Demon from Below—in a hopeless attempt to rekindle the fading flame of their origin.",
+      "connections": [
+        "The original Demon Prince was slain in a past age by Prince Lorian of Lothric.",
+        "The demons are a race born from the Flame of Chaos, the result of the Witch of Izalith's failed attempt to duplicate the First Flame.",
+        "The battle takes place in the ruins of the original Firelink Shrine from Dark Souls 1, a place of profound symbolic importance.",
+        "The model and concept for the boss were originally intended for a cut boss known as the 'Great Bat' in the Smouldering Lake area."
+      ]
+    },
+    "enemies": {
+      "Demon in Pain & Demon from Below": {
+        "hp": {
+          "ng": 7045,
+          "ng_plus": 7151
+        },
+        "description": "The first phase of the fight is against two distinct demons who share an identical moveset but cycle between an aggressive, flaming 'Empowered State' and a passive 'Dormant State' where they attack with ranged toxic abilities."
+      },
+      "Demon Prince": {
+        "hp": {
+          "ng": 7045,
+          "ng_plus": 7151
+        },
+        "description": "The second phase of the fight. The last of the two demons to be defeated is reborn as the Demon Prince, a far more powerful winged demon whose moveset is determined by which of the previous demons was killed last."
+      }
+    },
+    "phase_logic": [
+      {
+        "trigger": "Phase 1: The Duality of Pain and Ruin",
+        "effect": "The player fights the Demon in Pain and the Demon from Below simultaneously. They alternate between an 'Empowered' melee state and a 'Dormant' ranged toxic state. The Demon from Below starts Empowered."
+      },
+      {
+        "trigger": "Phase 2: The Rekindled Prince",
+        "effect": "After one of the demons is defeated, the other's death triggers a transformation into the Demon Prince. The Prince's moveset depends on who was killed last. Killing the Demon in Pain last results in the more difficult 'Meteor Prince,' while killing the Demon from Below last results in the more manageable 'Laser Prince.'"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Burn-out (Phase 1)",
+        "type": "Melee AoE",
+        "description": "The empowered demon slams both fists into the ground, creating a large point-blank explosion of fire.",
+        "damage_type": [
+          "Fire"
+        ],
+        "recommended_response": "Create distance to avoid the blast.",
+        "notes": "This attack signals the end of its Empowered phase and its transition to the Dormant state."
+      },
+      {
+        "name": "Laser Beam ('Laser Prince' Phase 2)",
+        "type": "Ranged",
+        "description": "The Prince rears its head back and unleashes a massive beam of fire from its mouth, sweeping it across the arena multiple times.",
+        "damage_type": [
+          "Fire"
+        ],
+        "recommended_response": "Sprint towards and behind the Prince as soon as he begins the attack.",
+        "notes": "This is the signature attack of the 'Laser Prince' and provides the largest and most important punishment window in the entire fight."
+      },
+      {
+        "name": "Fireball Shower / Meteors ('Meteor Prince' Phase 2)",
+        "type": "Ranged AoE",
+        "description": "The Prince flies to the edge of the arena and channels, calling down a devastating barrage of homing meteors.",
+        "damage_type": [
+          "Fire"
+        ],
+        "recommended_response": "This attack is notoriously difficult to dodge. The channeling animation can be interrupted with sustained, heavy damage.",
+        "notes": "This is the ultimate attack of the more difficult 'Meteor Prince' version and can easily be a one-shot kill."
+      },
+      {
+        "name": "Fiery Swoop / Claw Drag (Phase 2)",
+        "type": "Melee",
+        "description": "The Prince takes to the air and swoops down, dragging one of its claws across the ground, which leaves a long, damaging trail of lava in its wake.",
+        "damage_type": [
+          "Physical",
+          "Fire"
+        ],
+        "recommended_response": "Sprinting to the side is the most effective evasion.",
+        "notes": ""
+      }
+    ],
+    "resistances": {
+      "Phase 1 (Both Demons)": {
+        "physical": "Vulnerable to Slash (-18%) and Thrust (-2%).",
+        "elemental": "Near-immune to Fire (78%). Resistant to Magic and Lightning. Low resistance to Dark (17%).",
+        "auxiliary": "Susceptible to Bleed. Immune to Poison, Toxic, and Frost."
+      },
+      "Phase 2 (Demon Prince)": {
+        "physical": "Highly resistant to all physical damage (44-53% absorption).",
+        "elemental": "Near-immune to Fire (89%). Extremely resistant to Magic, Lightning, and Dark (60-63%).",
+        "auxiliary": "Susceptible to Bleed. Immune to Poison, Toxic, and Frost."
+      },
+      "Special": "All demon forms take 20% additional damage from Black Knight weapons."
+    },
+    "rewards": {
+      "souls": {
+        "NG": 100000,
+        "NG+": 200000,
+        "NG+2": 220000
+      },
+      "items": [
+        {
+          "condition": "Guaranteed drop upon defeat.",
+          "items": [
+            "Soul of the Demon Prince"
+          ]
+        },
+        {
+          "condition": "The Soul of the Demon Prince can be given to Ludleth of Courland for Soul Transposition.",
+          "items": [
+            "Demon's Scar",
+            "Seething Chaos"
+          ]
+        }
+      ]
+    },
+    "strategy": {
+      "general": [
+        "The single most important strategic decision is to kill the Demon in Pain (starts on the right, not on fire) first. This ensures the final phase is against the more manageable 'Laser Prince.'",
+        "In Phase 1, focus attacks on the currently Empowered (flaming) demon. When both demons are empowered, switch to pure survival and evasion until one enters a dormant state.",
+        "It is safer to stay close to the demons, as their most dangerous attacks are initiated from range. Positioning under their bodies can avoid many attacks."
+      ],
+      "melee_build": [
+        "Black Knight weapons are unequivocally the best choice due to their innate 20% bonus damage against demons.",
+        "Fast-hitting Bleed-infused weapons are also highly effective, as the demons are susceptible to Bleed in all phases.",
+        "Exploit the huge opening during the 'Laser Prince's' beam attack by getting behind it and unleashing a full stamina bar's worth of attacks."
+      ],
+      "ranged_build": [
+        "This fight is very challenging for casters due to high mobility and resistances, especially in Phase 2. Summoning is highly advised.",
+        "The sorcery Pestilent Mist is highly effective, as it deals damage based on max HP, bypassing their high resistances.",
+        "In Phase 1, Dark sorceries are effective. This strategy must be abandoned in Phase 2 due to a massive increase in Dark resistance."
+      ],
+      "coop": [
+        "Two powerful NPC phantoms can be summoned: Slave Knight Gael (near the bonfire) and Amnesiac Lapp (on the ledge before the drop).",
+        "Both NPCs are exceptionally competent tanks. Lapp is widely considered the more resilient of the two.",
+        "A 'split and conquer' strategy is most effective, with players dividing the demons' aggression to create safer openings."
+      ]
+    },
+    "theories": [
+      "The 'Split Entity' theory suggests that Lorian's victory over the original Demon Prince was incomplete, fracturing its being into the Demon in Pain and Demon from Below, and that Phase 2 is the literal reformation of this original entity.",
+      "The Prince's physical resemblance to the Bat Wing Demons, combined with their role in transporting the player to The Dreg Heap, suggests a direct hierarchical or evolutionary link between them."
+    ],
+    "notes": [
+      "The boss is the inaugural encounter of The Ringed City DLC and is mandatory for progression.",
+      "The arena is the ruins of the Firelink Shrine from the original Dark Souls.",
+      "A unique and non-obvious evasion for the 'Laser Prince's' attacks is to use the 'Stretch Out' gesture, which lowers the character's hitbox to the ground, allowing the beam to pass harmlessly overhead."
+    ]
+  },
+  {
+    "name": "Darkeater Midir",
+    "location": "The Ringed City",
+    "type": "solo_boss",
+    "is_optional": true,
+    "is_DLC": true,
+    "lore": {
+      "title": "The Last Descendant of Archdragons",
+      "description": "Darkeater Midir is an immortal dragon who was raised by the gods of Anor Londo[cite: 336]. He was entrusted with the eternal duty of consuming the encroaching Dark of the Abyss to protect the Ringed City[cite: 301, 337]. Over countless eons, this very act corrupted him, afflicting him with the Dark he was sworn to contain and transforming him from a noble guardian into a maddened beast[cite: 302, 343].",
+      "connections": [
+        "A direct descendant of the immortal Archdragons who ruled during the Age of Ancients[cite: 325].",
+        "Tasked by the gods to be their champion against the Abyss and to guard the sleeping Princess Filianore[cite: 337, 348].",
+        "His soul contains the memory of 'Old Moonlight,' a sorcery distinct from but reminiscent of the power of Seath the Scaleless, suggesting a deep connection[cite: 353, 354, 498].",
+        "His fall represents the ultimate futility of the gods' long war against the inevitable entropy of the Dark[cite: 367]."
+      ]
+    },
+    "enemies": {
+      "Darkeater Midir": {
+        "hp": {
+          "ng": 15860,
+          "ng_plus": 16098,
+          "ng_plus_2": 17708
+        },
+        "description": "An ancient dragon guardian who possesses the highest base health pool of any boss in Dark Souls 3[cite: 291, 372]. His long duty of consuming the Abyss has corrupted him, making him an Abyssal creature [cite: 328-329]."
+      }
+    },
+    "phase_logic": [
+      {
+        "trigger": "Start of the fight (100% - 50% HP)",
+        "effect": "In Phase 1, Midir uses a combination of powerful physical attacks and wide-arcing fire breath [cite: 398-399]."
+      },
+      {
+        "trigger": "Health reduced to below 50%",
+        "effect": "Midir ceases his assault and unleashes a massive, concussive shockwave of Dark energy, signaling the start of Phase 2 [cite: 402-404]."
+      },
+      {
+        "trigger": "Phase 2 (<50% HP)",
+        "effect": "Midir retains his entire Phase 1 moveset and augments it with new Abyssal abilities, including a swarm of homing Dark projectiles and a colossal Dark laser beam[cite: 407, 409]."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Double Bite & Fire Arc",
+        "type": "Melee/Ranged Combo",
+        "description": "Midir snaps twice with his jaws and immediately follows with a wide, 90-degree arc of fire breath[cite: 413].",
+        "damage_type": [
+          "Physical",
+          "Fire"
+        ],
+        "player_cue": "The boss snaps with its jaws from its right, then a second time straight forward[cite: 413].",
+        "recommended_response": "Dodge the bites diagonally forward towards his right claw, which positions you to roll through the fire breath and leaves his head open for 2-3 hits[cite: 413].",
+        "notes": "A common combo that offers a significant punish window if dodged correctly[cite: 413]."
+      },
+      {
+        "name": "Humanity Swarm (Pursuers)",
+        "type": "Ranged Projectile",
+        "description": "Midir slams a claw into the ground, causing slow-moving, homing dark orbs to emerge and track the player[cite: 413].",
+        "damage_type": [
+          "Dark"
+        ],
+        "player_cue": "The boss slams one of his claws into the ground[cite: 413].",
+        "recommended_response": "Focus entirely on evasion. Create distance and run in a wide circle around him; the orbs can be outrun or dodged with a simple roll[cite: 413].",
+        "notes": "This attack only occurs in Phase 2[cite: 409, 413]."
+      },
+      {
+        "name": "Abyssal Laser Barrage",
+        "type": "AoE Ranged",
+        "description": "Midir flies backward, charges dark energy, and unleashes a colossal, sweeping Dark laser beam that leaves a trail of delayed explosions[cite: 413].",
+        "damage_type": [
+          "Dark",
+          "Fire"
+        ],
+        "player_cue": "This move is typically triggered when the player is at a significant distance. Midir flies backward and charges dark energy in his mouth[cite: 413].",
+        "recommended_response": "The best counter is preventative: stay close to his head. If he starts the attack, sprint directly towards him and slightly to his left to get underneath him, where you are completely safe[cite: 413].",
+        "notes": "This is his signature move in Phase 2 and is capable of killing a player in a single blast[cite: 409]."
+      }
+    ],
+    "resistances": {
+      "physical": {
+        "notes": "Highly resistant to all physical damage, with Thrust being the least resisted type at 45% absorption[cite: 381]."
+      },
+      "elemental": {
+        "magic": "75% absorption (Extremely resistant)[cite: 381].",
+        "fire": "76% absorption (Extremely resistant)[cite: 381].",
+        "lightning": "61% absorption (Least resisted elemental type)[cite: 381].",
+        "dark": "89% absorption (Highest elemental resistance)[cite: 381]."
+      },
+      "auxiliary": {
+        "bleed": "Immune[cite: 381].",
+        "poison_toxic": "Immune[cite: 381].",
+        "frost": "Immune[cite: 381]."
+      },
+      "special": {
+        "abyssal_weakness": "Takes 20% additional damage from the Wolf Knight's Greatsword and the Farron Greatsword[cite: 331]."
+      }
+    },
+    "rewards": {
+      "souls": {
+        "NG": 150000,
+        "NG+": 300000,
+        "NG+2": 330000
+      },
+      "items": [
+        {
+          "condition": "Defeat Darkeater Midir",
+          "items": [
+            "Soul of Darkeater Midir"
+          ]
+        },
+        {
+          "condition": "Transpose Soul of Darkeater Midir",
+          "items": [
+            "Frayed Blade (Katana)[cite: 356].",
+            "Old Moonlight (Sorcery)[cite: 353]."
+          ]
+        }
+      ]
+    },
+    "strategy": {
+      "general": [
+        "Focus exclusively on attacking Midir's head, as it is his only weak point and takes double damage [cite: 418, 424-425].",
+        "Stay directly in front of his head to force his AI into its most predictable patterns[cite: 421].",
+        "Be patient and prioritize defense. Dodge an entire attack combo, land one or two safe hits on his head, and then retreat to recover stamina [cite: 433-434].",
+        "Sufficient damage to the head will eventually cause him to collapse, opening him up for a massive-damage riposte that can end the fight[cite: 428, 431]."
+      ],
+      "melee_build": [
+        "The Wolf Knight's Greatsword and Farron Greatsword are excellent choices due to their 20% damage bonus against Abyssal enemies like Midir[cite: 331, 439].",
+        "Buffing a purely physical weapon with the Lightning Blade miracle is superior to using a permanently Lightning-infused weapon[cite: 391].",
+        "High-AR weapons that focus on Thrust damage can be effective by exploiting his lowest physical absorption[cite: 392]."
+      ],
+      "ranged_build": [
+        "The sorcery 'Pestilent Mist' is an exceptionally safe and reliable method, as it creates a cloud that deals percentage-based damage, bypassing Midir's high resistances [cite: 450-451].",
+        "For Faith builds, the 'Lightning Arrow' miracle is a safe option as it can be cast while moving[cite: 457]."
+      ],
+      "coop": [
+        "Summoning phantoms is widely considered a disadvantage as it dramatically increases Midir's health and makes his AI dangerously unpredictable [cite: 459, 461-462].",
+        "If co-op is attempted, all players must stay grouped together directly in front of Midir's head to restore predictability to his attack patterns[cite: 466]."
+      ]
+    },
+    "theories": [
+      "The battle arena may be the same cave from the original Dark Souls intro where humanity was born, repurposed by Gwyn as a place to systematically cull the Pygmies by feeding them to Midir [cite: 474, 479-480].",
+      "Midir possesses a soul, unlike other Archdragons, possibly because he acquired it by consuming countless Humanities over eons [cite: 489-490], was granted one by the gods [cite: 492-493], or developed one due to a connection with Seath the Scaleless[cite: 494, 498]."
+    ],
+    "notes": [
+      "Midir possesses the highest base health of any boss in the Dark Souls series[cite: 291, 372].",
+      "The player must first encounter Midir on a bridge, where dealing enough damage causes him to fall into a chasm, unlocking the path to the true boss arena[cite: 307, 309, 311].",
+      "His design intelligently guides the player into a head-on confrontation, avoiding common frustrations with giant monster bosses[cite: 502]."
+    ]
+  },
+  {
+    "name": "Halflight, Spear of the Church",
+    "location": "The Ringed City",
+    "type": "solo_boss",
+    "is_optional": false,
+    "is_DLC": true,
+    "lore": {
+      "title": "Guardian of Filianore's Slumber",
+      "description": "The Spears of the Church are an ancient covenant sworn to protect the slumber of Princess Filianore, Lord Gwyn's youngest daughter[cite: 361]. The NPC version of this guardian, Halflight, was a young missionary from the lost land of Oolacile who, after a delegation to the Ringed City, chose to stay behind and became the 'last recorded Spear of the Church'[cite: 370, 371, 372].",
+      "connections": [
+        "The covenant serves to protect Princess Filianore from any who would disturb her rest [cite: 361-362].",
+        "Halflight's origin in Oolacile links him thematically to Princess Dusk from the first Dark Souls [cite: 368-369].",
+        "He wields the Frayed Blade, a weapon transposed from the soul of Darkeater Midir, another guardian of the church[cite: 385, 440].",
+        "The Spears are summoned to battle by the giant Judicator Argo, who serves as the arbiter of the King's decree [cite: 363-364]."
+      ]
+    },
+    "enemies": {
+      "Halflight, Spear of the Church": {
+        "hp": {
+          "ng": 1605,
+          "ng_plus": 1605
+        },
+        "description": "The default NPC boss for the encounter. He is a humanoid opponent from the land of Oolacile who wields a Frayed Blade, Knight Shield, and White Birch Bow. His health notably does not increase in subsequent NG cycles[cite: 315, 343, 370]."
+      },
+      "Painting Guardian": {
+        "hp": {
+          "ng": 794,
+          "ng_plus": 794
+        },
+        "description": "Supportive aides summoned by Judicator Argo. Their primary role is to heal the main boss and harass the player with ranged attacks. Their health also does not scale with NG cycles [cite: 316, 353-354]."
+      }
+    },
+    "phase_logic": [
+      {
+        "trigger": "Player enters the church",
+        "effect": "Judicator Argo summons the first Painting Guardian, and the fight begins."
+      },
+      {
+        "trigger": "After a short duration",
+        "effect": "The main boss, either the NPC Halflight or a human player, is summoned into the fight[cite: 292, 294]."
+      },
+      {
+        "trigger": "Main boss's HP falls below approximately 65%",
+        "effect": "A second Painting Guardian is summoned into the arena[cite: 399]."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Parry (Halflight)",
+        "type": "Defensive",
+        "description": "When his shield is raised, Halflight can execute a perfect, input-read parry against predictable R1 attacks, leading to a devastating riposte.",
+        "damage_type": [
+          "N/A"
+        ],
+        "player_cue": "Halflight has his Knight Shield raised.",
+        "recommended_response": "Never use standard R1 attacks from a parriable weapon when his shield is up. Counter with unparriable attacks like jumping attacks or two-handed Ultra Greatsword attacks[cite: 345].",
+        "notes": "This ability is designed to punish common PvE tactics ('R1 spam') and teach players skills necessary for PvP[cite: 348, 350]."
+      },
+      {
+        "name": "Soothing Sunlight (Painting Guardian)",
+        "type": "Miracle (Heal)",
+        "description": "A powerful burst heal that restores 30% of the Guardian's health if its own HP is low, or 21% of the main boss's health if the boss's HP falls below 50%.",
+        "damage_type": [
+          "N/A"
+        ],
+        "player_cue": "The Guardian kneels and begins casting a miracle with a Sacred Chime.",
+        "recommended_response": "Immediately interrupt the cast with attacks or a backstab. Allowing this spell to complete can undo significant progress.",
+        "notes": "This is the single most dangerous ability in the encounter and the primary reason why the Guardians must be prioritized[cite: 355]."
+      }
+    ],
+    "resistances": {
+      "physical": {
+        "halflight": "Average absorption around 17-20%[cite: 329].",
+        "painting_guardian": "Low absorption, around 10%[cite: 329]."
+      },
+      "elemental": {
+        "halflight": "Weak to Lightning and resistant to Magic [cite: 329, 331-332].",
+        "painting_guardian": "Weak to all elemental damage, especially Fire, Lightning, and Frost[cite: 329, 333]."
+      },
+      "auxiliary": {
+        "halflight": "Susceptible to Bleed, Poison/Toxic, and Frost[cite: 329].",
+        "painting_guardian": "Susceptible to all auxiliary effects[cite: 329]."
+      }
+    },
+    "rewards": {
+      "souls": {
+        "NG": 80000,
+        "NG+": 160000,
+        "NG+2": 176000
+      },
+      "items": [
+        {
+          "condition": "Defeat the boss for the first time in a playthrough",
+          "items": [
+            "Titanite Slab [cite: 336]",
+            "Filianore's Spear Ornament [cite: 337]"
+          ]
+        }
+      ]
+    },
+    "strategy": {
+      "general": [
+        "Guardian Priority is absolute. The Painting Guardians must be eliminated as quickly as possible to prevent them from healing the main boss [cite: 394-396].",
+        "Use the stone pillars in the arena for cover from ranged attacks and to separate the enemies, creating safe windows to heal or attack [cite: 401-404]."
+      ],
+      "melee_build": [
+        "Against the NPC, be aggressive when his shield is down, as his poise is low[cite: 407].",
+        "When his shield is raised, avoid standard attacks and use unparriable attacks (jumping attacks, two-handed ultra weapon attacks) to circumvent his perfect parry [cite: 409-410]."
+      ],
+      "ranged_build": [
+        "Pyromancy is highly effective, as the Guardians are weak to fire[cite: 416].",
+        "The Seething Chaos pyromancy can be cast behind pillars to bait the NPC into walking over the delayed explosion, dealing massive damage safely [cite: 417-418]."
+      ],
+      "coop": [
+        "Summoning allied phantoms gives the Spear boss substantial defensive buffs, which can make the fight much harder [cite: 420-422, 425].",
+        "A Spear facing four opponents gains a 75% absorption buff and massive poise, making them a walking fortress[cite: 423, 426]."
+      ]
+    },
+    "theories": [
+      "Halflight may have given his own soul to Darkeater Midir to bolster the dragon's strength against the Abyss, which would explain why Midir drops the covenant item and why Halflight has no soul of his own to give the player [cite: 441-443, 447].",
+      "Statues in the church depicting Ringed Knights with spears suggest they were the original Spears of the Church who later abandoned their duty [cite: 450-452]."
+    ],
+    "notes": [
+      "In online mode, the boss is preferentially a human player from the Spears of the Church covenant. If none are available, the game may 'abduct' any player with a summon sign in the area to serve as the boss [cite: 294-295].",
+      "The health of the NPC Halflight and his Painting Guardians does not increase in NG+ cycles, making the fight progressively easier in later playthroughs [cite: 315-316]."
+    ]
+  },
+  {
+    "name": "Slave Knight Gael",
+    "location": "The Ringed City",
+    "type": "solo_boss",
+    "is_optional": false,
+    "is_DLC": true,
+    "lore": {
+      "title": "The Final Encounter at the End of Time",
+      "description": "Gael was once a Slave Knight, a legion of Undead warriors used as expendable fodder by the gods[cite: 28]. Ages later, he found new purpose as a guardian to the Painter in the Painted World of Ariandel [cite: 35-36]. To help her create a new world, he embarked on an impossible quest to find the 'blood of the dark soul' to use as a pigment [cite: 41-42]. Upon reaching the Ringed City at the end of time, he found the blood of the pygmy lords had dried up[cite: 48]. In a final, desperate act of devotion, he consumed the Dark Soul himself, transforming into a ravenous beast, becoming the very thing he sought [cite: 50-52].",
+      "connections": [
+        "Was originally a member of the Slave Knights, conscripted for the gods' hopeless battles[cite: 28, 30].",
+        "Became a devoted guardian and 'uncle-like figure' to the Painter of Ariandel[cite: 36].",
+        "His quest for the Dark Soul pigment leads him to the Ringed City, the ancient home of the pygmy lords[cite: 44].",
+        "He is the final boss of the Dark Souls saga, encountered chronologically at the very end of the world[cite: 17]."
+      ]
+    },
+    "enemies": {
+      "Slave Knight Gael": {
+        "hp": {
+          "ng": 15037,
+          "ng_plus": 15263
+        },
+        "description": "The thematic and chronological final boss of the Dark Souls trilogy. A once-weary knight who, through consuming the Dark Soul, has become a hulking, ferocious beast wielding a broken greatsword, a repeating crossbow, and the power of the soul itself."
+      }
+    },
+    "phase_logic": [
+      {
+        "trigger": "Start of fight (100% - 65% HP)",
+        "effect": "Phase 1: Gael fights as a hunched, feral warrior, using aggressive, grounded combos with his greatsword [cite: 70-71]."
+      },
+      {
+        "trigger": "Health reduced to 65%",
+        "effect": "A cinematic cutscene plays where Gael consumes the blood of the Dark Soul, growing in size and transitioning to Phase 2 [cite: 74-78]."
+      },
+      {
+        "trigger": "Phase 2 (65% - 40% HP)",
+        "effect": "Gael fights with a new, more graceful moveset, incorporating his tattered cape as a delayed secondary attack, his crossbow, and miracles [cite: 79-83]."
+      },
+      {
+        "trigger": "Health reduced to 40%",
+        "effect": "A seamless in-game transition where Gael unleashes a Dark AoE explosion. The sky darkens and lightning begins to strike the arena, signaling Phase 3 [cite: 84-87]."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Enraged Combo (Phase 1)",
+        "type": "Combo",
+        "description": "Gael holds still and growls, then unleashes a frantic 3-slash combo, followed by a fourth slash and an aerial plunge if the player is close[cite: 100].",
+        "damage_type": [
+          "Physical"
+        ],
+        "player_cue": "He holds still and emits a distinct growl for a few seconds[cite: 100].",
+        "recommended_response": "Create distance immediately upon seeing the growl animation; do not try to trade damage[cite: 100].",
+        "notes": "His most dangerous combo in the first phase[cite: 100]."
+      },
+      {
+        "name": "Horizontal Attacks (Phase 2)",
+        "type": "Combo",
+        "description": "Gael swings his greatsword horizontally, and his cape follows each swing, dealing delayed Dark damage[cite: 81, 102].",
+        "damage_type": [
+          "Physical",
+          "Dark"
+        ],
+        "player_cue": "He begins a wide, horizontal sword swing[cite: 102].",
+        "recommended_response": "Be mindful of the delayed cape hitbox; dodge the sword, then be prepared for the cape's follow-up[cite: 102].",
+        "notes": "A core part of his moveset that integrates supernatural abilities[cite: 80]."
+      },
+      {
+        "name": "Weapon Art (Phase 3)",
+        "type": "AoE / Lunge",
+        "description": "Gael holds a stance with a glowing red light, performs a spin or lunge that unleashes a volley of skull projectiles, and follows up with a lunge-slam[cite: 104].",
+        "damage_type": [
+          "Physical",
+          "Dark",
+          "Lightning"
+        ],
+        "player_cue": "He holds his sword in a stance with a distinct glowing red light[cite: 104].",
+        "recommended_response": "Dodge the initial attack, then immediately reposition to avoid the lightning strikes that are summoned where the skulls land[cite: 104].",
+        "notes": "The skulls serve as markers for where lightning will strike moments later[cite: 91, 104]."
+      }
+    ],
+    "resistances": {
+      "physical": {
+        "notes": "Consistently high physical defense, with Strike and Thrust being his lowest resistances at 34% absorption[cite: 67]."
+      },
+      "elemental": {
+        "dark": "Becomes exceptionally resistant after Phase 1, with absorption jumping from 46% to 72%[cite: 65, 67].",
+        "other": "Highly resistant to Magic, Fire, and Lightning throughout the fight[cite: 67]."
+      },
+      "auxiliary": {
+        "notes": "Consistently susceptible to Bleed, Frost, and especially Poison/Toxic, which provide crucial avenues for exploitation [cite: 66-67]."
+      }
+    },
+    "rewards": {
+      "souls": {
+        "NG": 120000,
+        "NG+": 240000,
+        "NG+2": 264000
+      },
+      "items": [
+        {
+          "condition": "Defeat Slave Knight Gael",
+          "items": [
+            "Soul of Slave Knight Gael",
+            "Blood of the Dark Soul"
+          ]
+        }
+      ]
+    },
+    "strategy": {
+      "general": [
+        "Stay relatively close to bait out his more manageable melee combos; a purely defensive, long-range strategy is often ineffective [cite: 110-112].",
+        "Consistently roll towards his left side (his non-weapon side) and try to position yourself behind him to avoid many sweeping attacks [cite: 122-123].",
+        "Patience is critical; his attack chains are long, so it is safer to land one or two hits and retreat than to attempt a full combo and deplete your stamina[cite: 114, 116]."
+      ],
+      "melee_build": [
+        "The Hollowslayer Greatsword is arguably the optimal weapon, as it deals a 20% damage bonus to Gael in Phases 2 and 3 [cite: 126-127, 193-194].",
+        "Strike weapons like Vordt's Greathammer are highly effective, exploiting both his weakness to Strike damage and Frostbite [cite: 129-130]."
+      ],
+      "ranged_build": [
+        "Gael is extremely vulnerable to Poison and Toxic; the Storyteller's Staff weapon skill is famously effective, dealing massive damage over time [cite: 134-135].",
+        "Inflicting Frostbite deals a burst of damage and can be immediately reset with any Fire damage (like a Firebomb) to be re-applied repeatedly[cite: 138, 140]."
+      ],
+      "coop": [
+        "There are no NPC summons available for this fight; assistance is limited to other human players [cite: 145-146].",
+        "Summoning phantoms increases Gael's total health pool, so it is crucial that all participants can contribute effectively to the fight [cite: 149-150]."
+      ]
+    },
+    "theories": [
+      "Gael is considered the 'true' final boss of the series by many players due to his chronological placement at the end of time and the fight's focus on the Dark Soul, the essence of humanity [cite: 174-177].",
+      "A prominent theory suggests Gael himself shattered Filianore's egg in his search for the pygmies, thus creating the ashen wasteland where he makes his final stand [cite: 183-186]."
+    ],
+    "notes": [
+      "In Phases 2 and 3, Gael's enemy classification changes to 'Hollow'[cite: 193].",
+      "Gael can be staggered for a visceral attack if a projectile strikes his head during Phases 2 and 3[cite: 195].",
+      "The 'Blood of the Dark Soul' item can be given to the Painter in Ariandel to complete her quest and conclude the DLC's storyline[cite: 165, 167]."
+    ]
+  },
+  {
+    "name": "Champion's Gravetender & Gravetender Greatwolf",
+    "location": "Depths of the Painting, Painted World of Ariandel",
+    "type": "duo_boss",
+    "is_optional": true,
+    "is_DLC": true,
+    "lore": {
+      "title": "Guardians of the Forgotten Champion",
+      "description": "This duo does not guard a great king, but rather the humble grave of an unnamed Champion who long ago founded the Undead Matches to give purpose to the Undead [cite: 81-82]. The humanoid combatant, the Champion's Gravetender, is not the Champion himself but his loyal page. The Gravetender Greatwolf is the Champion's faithful beast companion. Together, they maintain a desperate vigil over their master's final resting place [cite: 85-86].",
+      "connections": [
+        "They guard the grave of the unnamed Champion who founded the in-game PvP arena, the Undead Matches.",
+        "The encounter is a thematic parallel and subversion of the legend of Knight Artorias and the Great Grey Wolf Sif [cite: 91-92, 97-98].",
+        "The Gravetender wears a Dark Mask, theorized to be a spoil of war won by his master, worn now in his memory [cite: 88-89]."
+      ]
+    },
+    "enemies": {
+      "Champion's Gravetender": {
+        "hp": {
+          "ng": 2791,
+          "ng_plus": 2794
+        },
+        "description": "A humanoid NPC-style opponent identified as the Champion's page. He wields the Valorheart sword and shield and will begin to use sorcery after his health is lowered [cite: 85, 113-114]."
+      },
+      "Gravetender Greatwolf": {
+        "hp": {
+          "ng": 4193,
+          "ng_plus": 4197
+        },
+        "description": "The Champion's large wolf companion and the primary threat of the encounter. A highly mobile beast with powerful charge attacks that can later become enraged, unlocking a Frost Breath attack[cite: 86, 129, 132]."
+      }
+    },
+    "phase_logic": [
+      {
+        "trigger": "Player enters the arena",
+        "effect": "Phase 1 begins against the Champion's Gravetender and three smaller wolves [cite: 109-110]."
+      },
+      {
+        "trigger": "Gravetender's health falls below 45%",
+        "effect": "The Gravetender summons the Gravetender Greatwolf and begins using sorceries, transitioning the fight to a duo encounter [cite: 112-113, 116]."
+      },
+      {
+        "trigger": "Greatwolf's health falls below 60%",
+        "effect": "The Greatwolf howls and enters an enraged state, gaining a 10% damage buff and unlocking its Frost Breath attack [cite: 120-122]."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Leaping Strike (Gravetender)",
+        "type": "Melee",
+        "description": "The Gravetender leaps forward and brings his sword down in a vertical slam.",
+        "damage_type": [
+          "Standard"
+        ],
+        "player_cue": "He telegraphs the attack with a large jump.",
+        "recommended_response": "Dodge forward or to the side as he jumps to create a large window for a backstab.",
+        "notes": "Highly punishable."
+      },
+      {
+        "name": "Cyclone Charge (Greatwolf)",
+        "type": "Melee",
+        "description": "The wolf wreathes itself in a vortex of wind and frost, then charges at the player at high speed, often two or three times in succession.",
+        "damage_type": [
+          "Standard",
+          "Frost"
+        ],
+        "player_cue": "A vortex of wind forms around the wolf's body.",
+        "recommended_response": "Wait for the wind to form before dodging to the side. Blocking is not recommended.",
+        "notes": "This is the wolf's signature attack."
+      },
+      {
+        "name": "Frost Breath (Greatwolf, Enraged)",
+        "type": "Ranged",
+        "description": "The wolf sweeps its head from side to side, breathing a wide cone of frost that deals immense damage and builds Frostbite.",
+        "damage_type": [
+          "Frost",
+          "Magic"
+        ],
+        "player_cue": "The wolf begins a sweeping motion with its head.",
+        "recommended_response": "Roll through the breath toward the wolf's body to get underneath it, providing a safe window to attack.",
+        "notes": "Only used after the wolf's health is below 60%."
+      }
+    ],
+    "resistances": {
+      "champion_gravetender": {
+        "notes": "Has high absorption against most damage types (around 40%). Susceptible to Bleed."
+      },
+      "gravetender_greatwolf": {
+        "notes": "Has very low absorption. Is weak to Strike damage (-10% absorption) and very weak to Fire damage (-16% absorption). Susceptible to Bleed and Frost [cite: 144-145]."
+      }
+    },
+    "rewards": {
+      "souls": {
+        "NG": 60000,
+        "NG+": 120000,
+        "NG+2": 132000
+      },
+      "items": [
+        {
+          "condition": "Defeat both bosses",
+          "items": [
+            "Valorheart",
+            "Champion's Bones"
+          ]
+        }
+      ]
+    },
+    "strategy": {
+      "general": [
+        "The recommended strategy is to focus all damage on the Champion's Gravetender first, eliminating him quickly to simplify the fight into a 1-on-1 duel with the Greatwolf [cite: 152-154].",
+        "Use the stone pillars in the arena to block charges, separate the two opponents, and create safe windows for healing [cite: 157-158].",
+        "Eliminate the three small wolves at the start of the fight immediately [cite: 148-149]."
+      ],
+      "melee_build": [
+        "The Gravetender is highly vulnerable to parries and backstabs [cite: 126, 161-162].",
+        "Against the Greatwolf, stay close to its flanks or underneath its body to avoid frontal attacks. Applying Bleed is exceptionally effective[cite: 163, 165]."
+      ],
+      "ranged_build": [
+        "Pyromancy is a superior choice due to the Greatwolf's significant weakness to Fire damage [cite: 169-170].",
+        "The Storyteller's Staff weapon art can inflict a potent, percentage-based poison, allowing for a low-risk victory by focusing on evasion [cite: 172-174]."
+      ],
+      "coop": [
+        "Use role-based delegation: have one player kite the Greatwolf while the others focus on eliminating the Gravetender[cite: 177, 179]."
+      ]
+    },
+    "theories": [
+      "The identity of the Champion they guard is unknown, with possibilities including an original character, a fallen Abyss Watcher, Champion Gundyr, or the protagonist of the first Dark Souls game [cite: 102, 107-108, 110].",
+      "The encounter is a deliberate subversion of the Artorias and Sif legend, presenting a more pathetic and desperate defense by a mere page and his wolf, rather than a noble tragedy[cite: 92, 94, 97]."
+    ],
+    "notes": [
+      "Defeating this boss is required to unlock the Undead Match PvP arena via the Champion's Bones item [cite: 58-59, 74-75].",
+      "The boss version of the Greatwolf's maximum HP can be permanently reduced by up to 20% by defeating it in two preliminary encounters elsewhere in the Painted World [cite: 185-187].",
+      "The boss is often criticized by the community for reusing enemy models and having chaotic mechanics [cite: 190-191]."
+    ]
+  },
+  {
+    "name": "Sister Friede & Father Ariandel",
+    "location": "Painted World of Ariandel",
+    "type": "duo_boss",
+    "is_optional": false,
+    "is_DLC": true,
+    "lore": {
+      "title": "The Unkindled Ash Who Abandoned Fire",
+      "description": "Sister Friede, originally known as Elfriede, was the eldest of the three sisters who founded the Sable Church of Londor. She is an Unkindled Ash—one who failed to link the Fire—who abandoned her duty and sought refuge in the Painted World [cite: 20-21, 23-24]. There, she and Father Ariandel chose to preserve the painting through rot and stasis, actively suppressing the flame that would naturally cleanse it to allow for a new world to be born [cite: 27-29].",
+      "connections": [
+        "The eldest of the three founding sisters of the Sable Church of Londor, a society of hollows [cite: 20-21].",
+        "An Unkindled Ash who rejected her duty to link the First Flame, creating a narrative parallel with the player character [cite: 23, 25-26].",
+        "Convinced Father Ariandel to use his own blood to suppress the flame and maintain the painting in a state of decay[cite: 29].",
+        "The battle is an ideological clash between two Unkindled who have chosen opposing paths regarding the cycle of Fire[cite: 25, 34]."
+      ]
+    },
+    "enemies": {
+      "Sister Friede (Phase 1)": {
+        "hp": {
+          "ng": 4863,
+          "ng_plus": 4868
+        },
+        "description": "A fast, agile humanoid opponent with very low poise. She wields a frost-enchanted scythe and can turn invisible to launch powerful attacks [cite: 59-62]."
+      },
+      "Father Ariandel & Sister Friede (Phase 2)": {
+        "hp": {
+          "ng": 7150,
+          "ng_plus": 7157
+        },
+        "description": "A duo fight where both bosses share a single health bar. Ariandel is a large, slow giant weak to elemental damage, while Friede acts as a ranged support character who can cast a powerful healing miracle [cite: 72, 74-75, 77-78]."
+      },
+      "Blackflame Friede (Phase 3)": {
+        "hp": {
+          "ng": 4863,
+          "ng_plus": 4868
+        },
+        "description": "A hyper-aggressive version of Friede resurrected with dark power. She wields a second scythe made of Blackflame and combines her previous moveset with new, devastating dark attacks, but retains her low poise [cite: 89, 91-94]."
+      }
+    },
+    "phase_logic": [
+      {
+        "trigger": "Start of fight",
+        "effect": "Phase 1: A one-on-one duel against Sister Friede[cite: 59]."
+      },
+      {
+        "trigger": "Depleting Friede's health bar in Phase 1",
+        "effect": "A cutscene plays where Father Ariandel revives Friede, initiating Phase 2[cite: 71]."
+      },
+      {
+        "trigger": "Depleting the shared health bar in Phase 2",
+        "effect": "A cinematic dialogue plays as Friede rises a third time, empowered as Blackflame Friede, initiating Phase 3 [cite: 87-89]."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Invisibility Grab (Phase 1)",
+        "type": "Grab",
+        "description": "Friede turns invisible, repositions, and charges an unblockable grab that deals massive damage.",
+        "damage_type": [
+          "Physical"
+        ],
+        "player_cue": "She leaps into the air shrouded in frost and vanishes.",
+        "recommended_response": "Track her movement by the trail of snow she kicks up or the sound of her footsteps. Hitting her will break the charge and make her visible again [cite: 65-66].",
+        "notes": "Leaves her open for a backstab if dodged correctly."
+      },
+      {
+        "name": "Healing Miracle (Phase 2)",
+        "type": "Heal",
+        "description": "Friede turns invisible and moves to a corner to cast a spell that restores a significant portion of the shared health bar.",
+        "damage_type": [
+          "N/A"
+        ],
+        "player_cue": "Friede turns invisible; a golden glow will reveal her location.",
+        "recommended_response": "This heal must be interrupted at all costs by rushing to her location and attacking her [cite: 78-80].",
+        "notes": "This is her most dangerous ability in Phase 2."
+      },
+      {
+        "name": "Blackflame Leap (Phase 3)",
+        "type": "AoE",
+        "description": "Blackflame Friede leaps high into the air and slams down, creating a Dark AoE and sending a line of blackflame along the ground.",
+        "damage_type": [
+          "Dark",
+          "Fire"
+        ],
+        "player_cue": "She leaps high into the air, wreathed in black flame.",
+        "recommended_response": "Roll under her as she descends to end up behind her for a guaranteed backstab opportunity.",
+        "notes": "This is her opening move in the final phase."
+      }
+    ],
+    "resistances": {
+      "friede_phases_1_and_3": {
+        "notes": "Slightly vulnerable to physical damage but has a high 39% resistance to Magic. She is immune to Frost [cite: 49-50]."
+      },
+      "father_ariandel_phase_2": {
+        "notes": "Highly resistant to physical damage but extremely weak to elemental attacks, especially Fire (-19%), Lightning (-27%), and Dark (-27%). He is also exceptionally vulnerable to the Bleed status effect [cite: 51-52]."
+      }
+    },
+    "rewards": {
+      "souls": {
+        "NG": 72000,
+        "NG+": 144000,
+        "NG+2": 158400
+      },
+      "items": [
+        {
+          "condition": "Defeat Phase 2 for the first time",
+          "items": [
+            "Titanite Slab"
+          ]
+        },
+        {
+          "condition": "Defeat Blackflame Friede (Phase 3)",
+          "items": [
+            "Soul of Sister Friede"
+          ]
+        }
+      ]
+    },
+    "strategy": {
+      "general": [
+        "Exploit Friede's extremely low poise in all phases with aggressive, sustained attacks to interrupt her and create openings [cite: 101-103].",
+        "Focus on learning to punish her telegraphed moves with backstabs, which provide both high damage and invincibility frames [cite: 106-107].",
+        "In Phase 2, focus all attacks on Father Ariandel to take advantage of his slow speed and crippling elemental weaknesses [cite: 81-82, 53]."
+      ],
+      "melee_build": [
+        "Fast weapons can stunlock Friede, while heavy weapons can break her stance in one or two hits [cite: 113-114].",
+        "Dodge-rolling is the superior defensive tactic, as many of her attacks are unblockable or deal elemental damage [cite: 115-116]."
+      ],
+      "ranged_build": [
+        "Sorcery is less effective against Friede due to her high Magic resistance, but Dark sorceries are more viable[cite: 119, 121].",
+        "Pyromancy is devastating against the fire-weak Father Ariandel[cite: 123].",
+        "The miracle Dorhys' Gnawing is highly effective against Father Ariandel due to his vulnerability to Bleed [cite: 124-125]."
+      ],
+      "coop": [
+        "The NPC Slave Knight Gael can be summoned for this fight, even while Unembered[cite: 128, 131].",
+        "Gael automatically joins the battle at the start of Phase 2, where he serves to draw the aggression of one boss, dramatically reducing the phase's difficulty [cite: 134-136]."
+      ]
+    },
+    "theories": [
+      "Friede's ability to use Blackflame in Phase 3 is likely an innate power from her Londor heritage that is finally unleashed by the catalyst of utter despair she feels upon her second defeat [cite: 145-146, 150-152, 153-156].",
+      "The relationship between Friede and Ariandel appears to be a willing, co-dependent partnership to preserve their world, rather than one of a captor and victim [cite: 163-167]."
+    ],
+    "notes": [
+      "This is the first true three-phase boss fight in the Dark Souls series[cite: 4].",
+      "Her invisibility in Phase 1 can be perfectly tracked by hitting her with a sticky projectile like a Throwing Knife or Kukri just as she vanishes [cite: 67-68, 170-171].",
+      "A Titanite Slab is awarded for defeating Phase 2 for the first time, rewarding players for overcoming the first major difficulty spike [cite: 43-44]."
+    ]
+  }
+]

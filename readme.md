@@ -35,6 +35,8 @@ Example:
   "name": "Asylum Demon",
   "location": "Northern Undead Asylum",
   "type": "solo_boss",
+  "is_optional": false,
+  "is_DLC": false,
   "lore": {
     "title": "The Gatekeeper of Lordran",
     "description": "The Asylum Demon is the first major challenge...",
@@ -82,9 +84,10 @@ The structure is designed to be consistent and easy to use programmatically, whi
 
 ## Project Status
 
-* Dark Souls I – boss data already available
-* Dark Souls III – in progress
-* Upcoming: mobs, weapons, armor, and more data from additional FromSoftware titles
+* **Dark Souls I – boss data available**
+* **Dark Souls III – boss data completed**
+* **Dark Souls II – currently in progress**
+* Future: mobs, weapons, armor, and additional content from other FromSoftware titles
 
 ---
 
